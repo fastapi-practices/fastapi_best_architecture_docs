@@ -1,5 +1,8 @@
 ---
 title: Pagination
+series: core-arch
+seriesOrder: 6
+description: fba wraps unified pagination on top of fastapi-pagination. The core implementation lives in backend/common/pagination.py.
 ---
 
 fba wraps unified pagination on top of `fastapi-pagination`. The core implementation lives in `backend/common/pagination.py`.

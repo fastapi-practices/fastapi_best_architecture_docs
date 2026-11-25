@@ -3,7 +3,8 @@ title: How to Authorize with a Custom Header Token in FastAPI
 createTime: 2025-03-09 18:00
 tags:
   - FastAPI
-permalink: /blog/u8tvb5fb/
+permalink: /en/blog/bb865lbr/
+description: In FastAPI's advanced security tutorials, two authorization approaches are introduced — OAuth2 scopes and HTTP Basic Auth
 ---
 
 In FastAPI's advanced security tutorials, two authorization approaches are introduced: OAuth2 scopes and HTTP Basic Auth. Both support Swagger documentation authorization and quick login-based auth in the docs UI.

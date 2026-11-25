@@ -1,5 +1,8 @@
 ---
 title: 路由
+series: core-arch
+seriesOrder: 3
+description: fba 中的路由遵循 Restful API 规范
 ---
 
 ::: tip

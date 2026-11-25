@@ -1,5 +1,8 @@
 ---
 title: schema
+series: core-arch
+seriesOrder: 2
+description: 在 fba 中，我们为 Schema 进行了大量量身定制，详情请查看：backend\common\schema.py
 ---
 
 ::: tip

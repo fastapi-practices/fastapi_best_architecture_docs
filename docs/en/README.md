@@ -6,9 +6,10 @@ watermark: false
 signDown: true
 config:
   - type: hero
-    background: tint-plate
     full: true
-    tintPlate: 240
+    effect: tint-plate
+    effectConfig:
+      rgb: 240
     hero:
       name: FastAPI Best Architecture
       tagline: Enterprise Backend Architecture
@@ -59,6 +60,8 @@ config:
         icon: ph:cloud-arrow-up-duotone
         details: Docker Compose ready with a production-ready PostgreSQL setup
         link: /en/backend/deploy/Docker
+  - type: LatestPosts
+    count: 6
   - type: ProjectStats
   - type: Testimonials
   - type: custom

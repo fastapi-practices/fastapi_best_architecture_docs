@@ -1,5 +1,6 @@
 ---
 title: 跨域
+description: 当进行前后端项目联调或服务器部署时，你通常会遇到跨域问题，不过没关系，你只需进入 backend/core/conf.py 文件，修改 CORS_ALLOWED…
 ---
 
 当进行前后端项目联调或服务器部署时，你通常会遇到跨域问题，不过没关系，你只需进入 `backend/core/conf.py` 文件，修改

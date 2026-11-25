@@ -1,5 +1,6 @@
 ---
 title: 缓存
+description: fba 使用 fastapi-redis-sdk（导入名为 redis_fastapi）提供缓存能力，并复用项目自己的 Redis 连接池
 ---
 
 fba 使用 [fastapi-redis-sdk](https://pypi.org/project/fastapi-redis-sdk/)（导入名为 `redis_fastapi`）提供缓存能力，并复用项目自己的 Redis 连接池

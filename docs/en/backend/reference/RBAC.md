@@ -1,5 +1,6 @@
 ---
 title: RBAC
+description: We implemented easy RBAC integration through custom dependency components that work with FastAPI Depends.
 ---
 
 We implemented easy RBAC integration through custom dependency components that work with FastAPI Depends.

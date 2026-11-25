@@ -1,5 +1,6 @@
 ---
 title: FAQ
+description: Star farming? Absolutely not. No matter the project, we firmly reject such dishonest behavior.
 ---
 
 ## Why Did Project Stars Surge in Dec 2025

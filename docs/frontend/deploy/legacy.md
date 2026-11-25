@@ -1,5 +1,6 @@
 ---
 title: 传统部署
+description: 前端传统部署：使用 Nginx 托管打包后的前端静态资源。
 ---
 
 ::: steps

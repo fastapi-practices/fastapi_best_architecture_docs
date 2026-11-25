@@ -1,5 +1,6 @@
 ---
 title: Cache
+description: fba uses fastapi-redis-sdk (imported as redis_fastapi) for caching, and reuses the project's own Redis connection pool
 ---
 
 fba uses [fastapi-redis-sdk](https://pypi.org/project/fastapi-redis-sdk/) (imported as `redis_fastapi`) for caching, and reuses the project's own Redis connection pool

@@ -1,5 +1,6 @@
 ---
 title: 配置
+description: fba 配置文件位于 backend/core/conf.py ，所有应用和插件的配置都应统一放置在此文件内，包含 标签的配置默认为环境变量配置
 ---
 
 ::: tip

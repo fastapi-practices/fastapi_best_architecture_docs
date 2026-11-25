@@ -3,7 +3,8 @@ title: 'Typing Cast: An Escape Hatch for Static Type Safety'
 createTime: 2025-9-11 12:30
 tags:
   - Python
-permalink: /blog/3bwawsgl/
+permalink: /en/blog/ua3f4clw/
+description: Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on
 ---
 
 Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on. But type checkers can be “too smart” and get lost with dynamic data or third-party libraries.

@@ -1,5 +1,6 @@
 ---
 title: JWT
+description: We wrote a JWT authorization middleware so every request can be authorized automatically
 ---
 
 We wrote a JWT authorization middleware so every request can be authorized automatically. User information is also cached and parsed with Redis and PyJWT to keep the performance impact as low as possible.

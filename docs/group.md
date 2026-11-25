@@ -1,5 +1,6 @@
 ---
 title: 交流群
+description: 通过 fba 作者主页与他互动 Discord 社区是我们的开发技术交流平台，这是一个充满活力的开源社区群组，欢迎来自全球的开发者、爱好者和用户。
 ---
 
 [通过 fba 作者主页与他互动](https://wu-clan.github.io/homepage/){.read-more}
@@ -22,6 +23,8 @@ border-radius: 8px;">
 </a>
 </button>
 :::
+
+@[qrcode card title="扫码加入 Discord 社区" align="center"](https://discord.com/invite/yNN3wTbVAC)
 
 <div align="center">
   <iframe src="https://discord.com/widget?id=1185035164577972344&theme=light" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

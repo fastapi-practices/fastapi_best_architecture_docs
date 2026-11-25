@@ -1,5 +1,6 @@
 ---
 title: 插件安装
+description: 插件安装：使用 fba CLI 或手动方式安装插件，并完成插件 SQL 与配置初始化。
 ---
 
 ::: tip

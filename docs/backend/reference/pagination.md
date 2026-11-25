@@ -1,5 +1,8 @@
 ---
 title: 分页
+series: core-arch
+seriesOrder: 6
+description: fba 基于 fastapi-pagination 封装了统一分页能力，核心实现位于 backend/common/pagination.py
 ---
 
 fba 基于 `fastapi-pagination` 封装了统一分页能力，核心实现位于 `backend/common/pagination.py`

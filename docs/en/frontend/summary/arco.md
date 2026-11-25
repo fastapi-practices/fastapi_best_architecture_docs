@@ -3,6 +3,7 @@ title: Arco Design Pro Experimental Implementation
 badge:
   text: Deprecated
   type: danger
+description: On March 29, 2025, we archived the Arco repository. It will no longer receive any updates
 ---
 
 <p style="color: red;">This version is no longer updated or maintained! The related code repository has been archived!</p>

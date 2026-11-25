@@ -4,7 +4,8 @@ createTime: 2025-10-13 18:30
 sticky: true
 tags:
   - Python
-permalink: /blog/0rcz5nnf/
+permalink: /en/blog/cyy4b8ki/
+description: In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…
 ---
 
 In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local storage (`threading.local`) does not fit nested async task execution.

@@ -1,5 +1,8 @@
 ---
 title: API Response
+series: core-arch
+seriesOrder: 7
+description: We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.
 ---
 
 We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.

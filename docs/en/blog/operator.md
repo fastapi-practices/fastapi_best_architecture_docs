@@ -3,7 +3,8 @@ title: How to Add Operator Info in FastAPI
 createTime: 2024-12-13 12:15
 tags:
   - FastAPI
-permalink: /blog/fbmjk8ke/
+permalink: /en/blog/lib1a43h/
+description: In common admin systems you often see fields like created-by and updated-by. How are they implemented? Below is how we integrate operator info in fba.
 ---
 
 In common admin systems you often see fields like created-by and updated-by. How are they implemented? Below is how we integrate operator info in fba.

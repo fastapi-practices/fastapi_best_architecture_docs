@@ -1,5 +1,6 @@
 ---
 title: Introduction
+description: A fastapi-best-architecture frontend implementation built on Vben Admin (Ant Design Vue Next)
 ---
 
 A fastapi-best-architecture frontend implementation built on Vben Admin (Ant Design Vue Next). The frontend is a monorepo, and the business application lives in `apps/web-antdv-next`.

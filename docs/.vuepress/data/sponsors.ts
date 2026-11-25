@@ -82,6 +82,17 @@ export function getBoothAspectRatio(key: string): string | undefined {
     return boothAspectRatio[key as BoothKey];
 }
 
+/**
+ * 展位比例的 CSS 值，例如 `7 / 3`
+ *
+ * 全站所有展位展示位（左侧边栏、浮窗、右侧栏、首页轮播）统一从这里取值，
+ * 保证「独家 / 金牌 7:3，银牌 5:3」在各处完全一致。
+ */
+export function getBoothAspectRatioCss(key: string): string {
+    const ratio = getBoothAspectRatio(key) ?? '7:3';
+    return ratio.replace(':', ' / ');
+}
+
 export function shouldShowSponsor(sponsor: Sponsor): boolean {
     if (!sponsor.alt || sponsor.alt.includes(PLACEHOLDER_ALT) || !sponsor.expiryTime) {
         return false;

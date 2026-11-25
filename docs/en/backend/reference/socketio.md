@@ -1,5 +1,6 @@
 ---
 title: Socket.IO
+description: FastAPI already supports WebSocket directly. fba still integrates Socket.IO because it provides a more complete package around event models, automatic…
 ---
 
 ## Why Not Raw WebSockets?

@@ -1,5 +1,6 @@
 ---
 title: CORS
+description: When integrating frontend and backend projects or deploying to a server, you will often hit cross-origin issues
 ---
 
 When integrating frontend and backend projects or deploying to a server, you will often hit cross-origin issues. Just open `backend/core/conf.py` and update the `CORS_ALLOWED_ORIGINS` setting to resolve CORS-related problems.

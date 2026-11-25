@@ -1,5 +1,8 @@
 ---
 title: 模型
+series: core-arch
+seriesOrder: 1
+description: 通用模型位于 backend/common/model.py 文件中
 ---
 
 ::: tip

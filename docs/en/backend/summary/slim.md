@@ -1,5 +1,6 @@
 ---
 title: Slim Edition
+description: The FastAPI Best Architecture slim edition keeps the core layering and a minimal runnable codebase to lower the cost of secondary customization.
 ---
 
 The FastAPI Best Architecture slim edition keeps the core layering and a minimal runnable codebase to lower the cost of secondary customization.

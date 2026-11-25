@@ -40,13 +40,13 @@ interface FaqItem {
 
 const { t, tm, withLocale } = useI18n()
 
-const activeTab = ref<SponsorTab>('booth')
+const activeTab = ref<SponsorTab>('honor')
 const copiedSnippet = ref<SnippetKey | ''>('')
 let copiedSnippetTimer: ReturnType<typeof setTimeout> | null = null
 
 const tabs = computed(() => [
-  { key: 'booth' as const, label: t('sponsors.boothTab') },
   { key: 'honor' as const, label: t('sponsors.honorTab') },
+  { key: 'booth' as const, label: t('sponsors.boothTab') },
 ])
 
 const paymentMethods = computed(() => [
@@ -176,8 +176,8 @@ const copySnippet = async (key: SnippetKey, lines: string[]) => {
 }
 
 function tabFromHash(): SponsorTab {
-  if (typeof window === 'undefined') return 'booth'
-  return window.location.hash.replace(/^#/, '') === 'honor' ? 'honor' : 'booth'
+  if (typeof window === 'undefined') return 'honor'
+  return window.location.hash.replace(/^#/, '') === 'booth' ? 'booth' : 'honor'
 }
 
 function setTab(tab: SponsorTab) {
@@ -228,6 +228,32 @@ onBeforeUnmount(() => {
         {{ tab.label }}
       </button>
     </nav>
+
+    <section v-show="activeTab === 'honor'" id="honor" class="tab-panel" aria-labelledby="honor-title">
+      <div class="section-title">
+        <h2 id="honor-title">{{ t('sponsors.honorTitle') }}</h2>
+        <p>{{ t('sponsors.honorIntro') }}</p>
+      </div>
+
+      <div class="payment-grid">
+        <article v-for="method in paymentMethods" :key="method.name" class="payment-card">
+          <div class="card-title">
+            <SponsorIcon :name="method.icon" />
+            <h3>{{ method.name }}</h3>
+          </div>
+          <img v-if="method.image" :src="method.image" :alt="method.name" loading="lazy" />
+          <a v-else-if="method.link" :href="method.link" target="_blank" rel="noreferrer" class="payment-link">
+            {{ method.linkText || t('sponsors.otherFallback') }}
+            <SponsorIcon name="arrow-right" />
+          </a>
+        </article>
+      </div>
+
+      <aside class="callout-card tip">
+        <strong>{{ t('sponsors.tipLabel') }}</strong>
+        <span>{{ t('sponsors.tipBefore') }} <a :href="groupLink">Discord</a> {{ t('sponsors.tipAfter') }}</span>
+      </aside>
+    </section>
 
     <section v-show="activeTab === 'booth'" id="booth" class="tab-panel" aria-labelledby="booth-title">
       <div class="section-title with-action">
@@ -316,31 +342,6 @@ onBeforeUnmount(() => {
       </div>
     </section>
 
-    <section v-show="activeTab === 'honor'" id="honor" class="tab-panel" aria-labelledby="honor-title">
-      <div class="section-title">
-        <h2 id="honor-title">{{ t('sponsors.honorTitle') }}</h2>
-        <p>{{ t('sponsors.honorIntro') }}</p>
-      </div>
-
-      <div class="payment-grid">
-        <article v-for="method in paymentMethods" :key="method.name" class="payment-card">
-          <div class="card-title">
-            <SponsorIcon :name="method.icon" />
-            <h3>{{ method.name }}</h3>
-          </div>
-          <img v-if="method.image" :src="method.image" :alt="method.name" loading="lazy" />
-          <a v-else-if="method.link" :href="method.link" target="_blank" rel="noreferrer" class="payment-link">
-            {{ method.linkText || t('sponsors.otherFallback') }}
-            <SponsorIcon name="arrow-right" />
-          </a>
-        </article>
-      </div>
-
-      <aside class="callout-card tip">
-        <strong>{{ t('sponsors.tipLabel') }}</strong>
-        <span>{{ t('sponsors.tipBefore') }} <a :href="groupLink">Discord</a> {{ t('sponsors.tipAfter') }}</span>
-      </aside>
-    </section>
   </main>
 </template>
 

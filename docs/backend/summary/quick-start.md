@@ -1,5 +1,6 @@
 ---
 title: 快速开始
+description: 此项目支持创建模板仓库，你可以直接创建一个非 fork 的个人仓库。如图所示，进入此项目 GitHub 首页，使用 use this template 按钮创建
 ---
 
 ::: caution

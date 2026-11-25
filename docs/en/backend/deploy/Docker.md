@@ -1,5 +1,6 @@
 ---
 title: Docker Deployment
+description: Local deployment is meant to quickly provide a local API service.
 ---
 
 ::: info

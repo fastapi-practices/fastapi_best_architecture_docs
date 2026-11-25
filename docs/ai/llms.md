@@ -1,5 +1,6 @@
 ---
 title: LLMs.txt
+description: 本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 fba
 ---
 
 本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 fba

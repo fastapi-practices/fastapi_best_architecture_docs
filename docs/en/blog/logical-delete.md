@@ -3,7 +3,8 @@ title: Migrating FastAPI from Physical Delete to Logical Delete
 createTime: 2026-05-30 17:30
 tags:
   - FastAPI
-permalink: /blog/s6ygw32m/
+permalink: /en/blog/fkfs0m05/
+description: In admin systems, delete is rarely a simple delete from table where id = ?.
 ---
 
 In admin systems, delete is rarely a simple `delete from table where id = ?`.

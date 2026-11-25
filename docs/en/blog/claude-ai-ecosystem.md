@@ -4,7 +4,8 @@ createTime: 2026-1-14 13:30
 sticky: true
 tags:
   - AI
-permalink: /blog/b7igpw0h/
+permalink: /en/blog/4l7pf9p3/
+description: Claude's agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…
 ---
 
 Claude's agentic capabilities keep growing. With the launch of **Skills**, users are paying more attention to how each component in the ecosystem roles and collaborates.

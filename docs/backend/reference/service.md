@@ -1,5 +1,8 @@
 ---
 title: Service
+series: core-arch
+seriesOrder: 4
+description: Service 层是 fba 三层架构的中间层：向上承接 API 层的调用，向下编排 CRUD 层的数据库操作，负责业务逻辑、数据处理与异常处理
 ---
 
 ::: tip

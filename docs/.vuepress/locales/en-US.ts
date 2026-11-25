@@ -171,7 +171,7 @@ export default {
       ],
     },
     professional: {
-      title: 'Sponsor',
+      title: 'Professional',
       description: 'Thank the maintainers and help fba keep shipping',
       priceCurrent: 'Any amount',
       features: [
@@ -187,7 +187,7 @@ export default {
       description: 'Custom services for teams and large-scale projects',
       priceCurrent: 'Custom quote',
       features: [
-        'Everything in Sponsor',
+        'Everything in Professional',
         'Private enterprise group',
         '1-on-1 deployment guidance',
         'Architecture Q&A',
@@ -347,6 +347,12 @@ export default {
     title: 'Buy fba a milk tea 🧋',
     desc: 'If fba saved you time, treat the author to a milk tea and help us go further',
     support: 'Support us',
+  },
+  latestPosts: {
+    title: 'Latest Posts',
+    subtitle: 'Technical notes and practical insights from the fba blog',
+    empty: 'No posts yet',
+    more: 'View all posts',
   },
   marketplace: {
     title: 'Plugin Marketplace',

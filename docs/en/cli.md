@@ -1,5 +1,6 @@
 ---
 title: CLI
+description: This CLI differs slightly from the backend built-in CLI. It targets full-stack frontend and backend projects.
 ---
 
 This CLI differs slightly from the [backend built-in CLI](./backend/reference/cli.md). It targets full-stack frontend and backend projects.

@@ -3,7 +3,8 @@ title: Why fba Uses JWT Auth Middleware in FastAPI
 createTime: 2025-06-15 17:42
 tags:
   - FastAPI
-permalink: /blog/f6608abs/
+permalink: /en/blog/ibigfps6/
+description: Security authentication is essential when building modern web apps. Let's look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…
 ---
 
 Security authentication is essential when building modern web apps. Let's look at the JWT auth middleware in fba:

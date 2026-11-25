@@ -1,5 +1,8 @@
 ---
 title: Model
+series: core-arch
+seriesOrder: 1
+description: Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.
 ---
 
 ::: tip

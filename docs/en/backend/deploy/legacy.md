@@ -1,5 +1,6 @@
 ---
 title: Traditional Deployment
+description: Traditional deployment — run fba with Nginx and Supervisor when containers are not available.
 ---
 
 ::: note

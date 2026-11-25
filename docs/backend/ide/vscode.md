@@ -1,5 +1,6 @@
 ---
 title: vscode
+description: Visual Studio Code 官网 如果你想在 vscode 中对 fba 进行调试，请创建 .vscode/launch.json 文件并添加以下配置
 ---
 
 [**Visual Studio Code** 官网](https://code.visualstudio.com/){.read-more}

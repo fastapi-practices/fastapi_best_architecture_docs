@@ -1,5 +1,6 @@
 ---
 title: celery
+description: Celery is a mature distributed task queue in the Python ecosystem. It has many concepts and can be hard to grasp at first, so this page explains its c…
 ---
 
 Celery is a mature distributed task queue in the Python ecosystem. It has many concepts and can be hard to grasp at first, so this page explains its core components and use cases in the context of fba's integration.

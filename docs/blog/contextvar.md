@@ -5,6 +5,7 @@ sticky: true
 tags:
   - Python
 permalink: /blog/cyy4b8ki/
+description: 在异步编程和并发场景中，如何优雅地管理上下文相关的状态变量？传统的全局变量容易导致状态污染，而线程本地存储（ threading.local）又不适合异步任务的…
 ---
 
 在异步编程和并发场景中，如何优雅地管理上下文相关的状态变量？传统的全局变量容易导致状态污染，而线程本地存储（

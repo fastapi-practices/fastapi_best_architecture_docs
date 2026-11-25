@@ -37,23 +37,13 @@ export const zhNavbar: ThemeNavItem[] = defineNavbarConfig([
                 ],
             },
             {
-                text: "工程化",
-                items: [
-                    {
-                        text: "架构",
-                        icon: "material-symbols:account-tree-outline",
-                        link: "/architecture",
-                    },
-                    {
-                        text: "CLI",
-                        icon: "material-symbols:terminal",
-                        link: "/cli",
-                    },
-                ],
-            },
-            {
                 text: "更多",
                 items: [
+                    {
+                        text: "系列专栏",
+                        icon: "material-symbols:library-books-outline",
+                        link: "/series/",
+                    },
                     {
                         text: "更新记录",
                         icon: "material-symbols:history",

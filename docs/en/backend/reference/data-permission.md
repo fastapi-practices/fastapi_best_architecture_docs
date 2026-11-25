@@ -1,5 +1,6 @@
 ---
 title: Data Permission
+description: Data permission is designed to attach permissions to data. Common implementations include "own data only", "department data only", and so on
 ---
 
 Data permission is designed to attach permissions to data. Common implementations include "own data only", "department data only", and so on. These are data permissions. You can give different roles different data permissions to isolate users from data.

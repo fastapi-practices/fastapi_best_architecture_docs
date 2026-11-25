@@ -4,7 +4,8 @@
       <h2 class="ss-title">{{ t('sponsorUi.goldTitle') }}</h2>
     </header>
     <div v-if="goldSponsorsList.length > 0" class="ss-grid ss-gold">
-      <div v-for="(item, index) in goldSponsorsList" :key="(item.link || item.alt || '') + index" class="ss-card">
+      <div v-for="(item, index) in goldSponsorsList" :key="(item.link || item.alt || '') + index" class="ss-card"
+        :style="{ aspectRatio: goldRatio }">
         <a v-if="item.href" :href="item.href" target="_blank" rel="noopener noreferrer" class="ss-card-link no-icon">
           <SponsorMedia :src="item.link" :alt="item.alt" :ink="item.ink" />
         </a>
@@ -18,7 +19,8 @@
       <h2 class="ss-title">{{ t('sponsorUi.silverTitle') }}</h2>
     </header>
     <ClientOnly v-if="silverMarquee">
-      <Swiper class="vp-swiper swiper-no-swiping" :style="{ width: '100%', height: '168px' }" :modules="silverModules"
+      <Swiper class="vp-swiper swiper-no-swiping" :style="{ width: '100%', height: silverHeight + 'px' }"
+        :modules="silverModules"
         :autoplay="{ delay: 0, disableOnInteraction: false }" :slides-per-view="4" :space-between="10" :loop="true"
         :speed="5000" @swiper="onSilverSwiper">
         <SwiperSlide v-for="(item, index) in generalSponsorsList" :key="(item.link || item.alt || '') + index">
@@ -31,7 +33,8 @@
       </Swiper>
     </ClientOnly>
     <div v-else-if="generalSponsorsList.length > 0" class="ss-grid ss-silver">
-      <div v-for="(item, index) in generalSponsorsList" :key="(item.link || item.alt || '') + index" class="ss-card">
+      <div v-for="(item, index) in generalSponsorsList" :key="(item.link || item.alt || '') + index" class="ss-card"
+        :style="{ aspectRatio: silverRatio }">
         <a v-if="item.href" :href="item.href" target="_blank" rel="noopener noreferrer" class="ss-card-link no-icon">
           <SponsorMedia :src="item.link" :alt="item.alt" :ink="item.ink" />
         </a>
@@ -48,9 +51,9 @@ import { useMutationObserver } from '@vueuse/core'
 import { Autoplay } from 'swiper/modules'
 import type { Swiper as SwiperType } from 'swiper/types'
 import { Swiper, SwiperSlide } from 'swiper/vue'
-import { computed, onMounted } from 'vue'
+import { computed, onMounted, onBeforeUnmount, ref } from 'vue'
 import { withBase } from 'vuepress/client'
-import { goldSponsors, generalSponsors, shouldShowSponsor } from '../data/sponsors'
+import { goldSponsors, generalSponsors, shouldShowSponsor, getBoothAspectRatioCss } from '../data/sponsors'
 import { useI18n } from '../composables/useI18n'
 import SponsorMedia from './SponsorMedia.vue'
 
@@ -67,10 +70,31 @@ const silverMarquee = computed(() => generalSponsorsList.value.length > 4)
 
 const silverModules = [Autoplay]
 
+// 金牌 7:3、银牌 5:3，比例统一由 boothAspectRatio 控制
+const goldRatio = getBoothAspectRatioCss('gold')
+const silverRatio = getBoothAspectRatioCss('silver')
+
+// 银牌走马灯：每屏 4 个，按 5:3 计算高度，保证每个展位比例正确
+const SILVER_SLIDES_PER_VIEW = 4
+const SILVER_SPACE_BETWEEN = 10
+const silverHeight = ref(168)
+
 let silverSwiper: SwiperType | undefined
+let silverResizeObserver: ResizeObserver | undefined
+
+function updateSilverHeight() {
+  const el = silverSwiper?.el as HTMLElement | undefined
+  if (!el) return
+  const width = el.clientWidth
+  if (!width) return
+  const slideWidth = (width - SILVER_SPACE_BETWEEN * (SILVER_SLIDES_PER_VIEW - 1)) / SILVER_SLIDES_PER_VIEW
+  if (slideWidth <= 0) return
+  silverHeight.value = Math.round((slideWidth * 3) / 5)
+}
 
 function onSilverSwiper(swiper: SwiperType) {
   silverSwiper = swiper
+  updateSilverHeight()
 }
 
 onMounted(() => {
@@ -80,6 +104,20 @@ onMounted(() => {
     silverSwiper.wrapperEl.style.transform = 'translate3d(0px, 0px, 0px)'
     setTimeout(() => silverSwiper?.update(), 350)
   }, { attributeFilter: ['data-theme'] })
+
+  // 容器宽度变化时同步更新走马灯高度，保持 5:3 比例
+  if (silverSwiper?.el) {
+    silverResizeObserver = new ResizeObserver(() => {
+      updateSilverHeight()
+      silverSwiper?.update()
+    })
+    silverResizeObserver.observe(silverSwiper.el)
+  }
+})
+
+onBeforeUnmount(() => {
+  silverResizeObserver?.disconnect()
+  silverResizeObserver = undefined
 })
 </script>
 
@@ -152,15 +190,13 @@ onMounted(() => {
   height: 100%;
 }
 
-/* 金牌 7:3，银牌 5:3，与展位素材比例保持一致 */
+/* 金牌 7:3，银牌 5:3，与展位素材比例保持一致（比例由 boothAspectRatio 统一控制） */
 .ss-gold .ss-card {
   width: min(100%, 377px);
-  aspect-ratio: 7 / 3;
 }
 
 .ss-silver .ss-card {
   width: min(100%, 280px);
-  aspect-ratio: 5 / 3;
 }
 
 .sponsor-swiper :deep(.vp-swiper) {

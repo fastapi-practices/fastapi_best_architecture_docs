@@ -1,5 +1,8 @@
 ---
 title: Preface
+series: plugin-dev
+seriesOrder: 1
+description: Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.
 ---
 
 ::: warning

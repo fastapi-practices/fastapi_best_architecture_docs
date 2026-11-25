@@ -1,5 +1,8 @@
 ---
 title: 前言
+series: plugin-dev
+seriesOrder: 1
+description: 提供一个共创平台，告别高耦合集成，让功能变得像乐高一样随意拼装
 ---
 
 ::: warning

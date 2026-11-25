@@ -1,5 +1,6 @@
 ---
 title: Transactions
+description: By default, if you set the database engine parameter echo to True, you will see that transactions are always opened — even for query statements
 ---
 
 By default, if you set the database engine parameter `echo` to True, you will see that transactions are always opened — even for query statements. This is not because we misuse SQLAlchemy. See [#6921](https://github.com/sqlalchemy/sqlalchemy/discussions/6921) and [#12782](https://github.com/sqlalchemy/sqlalchemy/discussions/12782) for details.

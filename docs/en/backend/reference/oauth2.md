@@ -1,5 +1,6 @@
 ---
 title: OAuth 2.0
+description: In fba we integrate OAuth 2.0 with fastapi-oauth20. You can find our official implementation example under backend/plugin/oauth2.
 ---
 
 In fba we integrate OAuth 2.0 with [fastapi-oauth20](https://github.com/fastapi-practices/fastapi-oauth20). You can find our official implementation example under `backend/plugin/oauth2`.

@@ -1,5 +1,6 @@
 ---
 title: CLI
+description: 此 CLI 工具的实现与后端内置存在些许不同，目标用于完整的前后端工程
 ---
 
 此 CLI 工具的实现与[后端内置](./backend/reference/cli.md)存在些许不同，目标用于完整的前后端工程

@@ -1,5 +1,6 @@
 ---
 title: Quick Start
+description: The frontend is based on the Vben Admin monorepo; pnpm dev uses turbo-run to let you pick the app to start in the terminal
 ---
 
 ::: caution

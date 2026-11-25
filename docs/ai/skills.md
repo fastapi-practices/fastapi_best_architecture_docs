@@ -1,5 +1,6 @@
 ---
 title: Skills
+description: Skills 介绍 fba 技能覆盖编码风格、Service / CRUD 开发流程、分页、缓存、Celery、i18n、插件开发与分享指导，使用前先安装
 ---
 
 [Skills 介绍](../blog/claude-ai-ecosystem.md){.read-more}

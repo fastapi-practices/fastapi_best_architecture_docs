@@ -1,5 +1,6 @@
 ---
 title: Community Open Source
+description: The author is waiting eagerly for your contributions 🥹 — this is your show time!
 ---
 
 The author is waiting eagerly for your contributions 🥹 — this is your show time!

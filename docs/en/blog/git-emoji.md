@@ -3,7 +3,8 @@ title: 'Git: Add Emoji to Commit Messages'
 createTime: 2025-12-15 18:18
 tags:
   - Git
-permalink: /blog/e8xue309/
+permalink: /en/blog/k3f62hi5/
+description: Emojis supported in git commit messages.
 ---
 
 Emojis supported in git commit messages.

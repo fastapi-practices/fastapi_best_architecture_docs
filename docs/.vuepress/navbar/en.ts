@@ -37,21 +37,6 @@ export const enNavbar: ThemeNavItem[] = defineNavbarConfig([
                 ],
             },
             {
-                text: "Engineering",
-                items: [
-                    {
-                        text: "Architecture",
-                        icon: "material-symbols:account-tree-outline",
-                        link: "/en/architecture",
-                    },
-                    {
-                        text: "CLI",
-                        icon: "material-symbols:terminal",
-                        link: "/en/cli",
-                    },
-                ],
-            },
-            {
                 text: "More",
                 items: [
                     {
@@ -162,6 +147,11 @@ export const enNavbar: ThemeNavItem[] = defineNavbarConfig([
             {
                 text: "Updates",
                 items: [
+                    {
+                        text: "Series",
+                        icon: "material-symbols:library-books-outline",
+                        link: "/en/series/",
+                    },
                     {
                         text: "Blog",
                         badge: { text: "Charge Station", type: "tip" },

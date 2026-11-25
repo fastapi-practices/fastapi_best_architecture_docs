@@ -1,5 +1,6 @@
 ---
 title: 加入团队
+description: FastAPI Practices 及其生态系统的成长离不开开源社区的支持，如果您喜欢我们的产品并愿意参与其中，我们将不胜荣幸。
 ---
 
 [FastAPI Practices](https://github.com/fastapi-practices) 及其生态系统的成长离不开开源社区的支持，如果您喜欢我们的产品并愿意参与其中，我们将不胜荣幸。

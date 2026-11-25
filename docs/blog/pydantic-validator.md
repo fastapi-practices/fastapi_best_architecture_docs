@@ -4,6 +4,7 @@ createTime: 2026-1-18 22:30
 tags:
   - Pydantic
 permalink: /blog/zmrwdlky/
+description: 这些是最常用的简单约束，直接在 Field 中传递
 ---
 
 ## 内置约束参数

@@ -1,5 +1,6 @@
 ---
 title: LLMs.txt
+description: This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.
 ---
 
 This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.

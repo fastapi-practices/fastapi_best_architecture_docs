@@ -1,5 +1,8 @@
 ---
 title: Sharing Plugins
+series: plugin-dev
+seriesOrder: 3
+description: To share a plugin with others, you must create a public GitHub repository for it.
 ---
 
 To share a plugin with others, you must create a public GitHub repository for it.

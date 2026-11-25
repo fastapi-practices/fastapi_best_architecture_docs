@@ -163,7 +163,7 @@ export default {
       ],
     },
     professional: {
-      title: '赞助支持',
+      title: '专业版',
       description: '感谢开发者，帮助 fba 持续更新',
       priceCurrent: '任意金额',
       features: [
@@ -179,7 +179,7 @@ export default {
       description: '为团队与大规模项目提供定制服务',
       priceCurrent: '沟通定价',
       features: [
-        '包含赞助支持全部权益',
+        '包含专业版全部权益',
         '专属企业群组',
         '1对1部署指导',
         '架构使用答疑',
@@ -335,6 +335,12 @@ export default {
     title: '请 fba 喝杯奶茶 🧋',
     desc: '如果 fba 为你省下时间，欢迎请作者喝杯奶茶，让我们走得更远',
     support: '支持一下',
+  },
+  latestPosts: {
+    title: '最新文章',
+    subtitle: '来自 fba 博客的技术分享与实践笔记',
+    empty: '暂无文章',
+    more: '查看全部文章',
   },
   marketplace: {
     title: '插件市场',

@@ -1,5 +1,8 @@
 ---
 title: 插件开发
+series: plugin-dev
+seriesOrder: 2
+description: 如果应用级插件或扩展级插件符合插件开发的要求，则插件中的路由会自动注入到 FastAPI 应用中。
 ---
 
 ::: tip

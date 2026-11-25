@@ -1,5 +1,6 @@
 ---
 title: Join the Team
+description: The growth of FastAPI Practices and its ecosystem depends on the open-source community
 ---
 
 The growth of [FastAPI Practices](https://github.com/fastapi-practices) and its ecosystem depends on the open-source community. If you enjoy our work and would like to take part, we would be honored.

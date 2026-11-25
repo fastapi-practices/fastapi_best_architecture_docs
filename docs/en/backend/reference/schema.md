@@ -1,5 +1,8 @@
 ---
 title: schema
+series: core-arch
+seriesOrder: 2
+description: In fba, Schema has been heavily customized. See — backend\common\schema.py
 ---
 
 ::: tip

@@ -1,5 +1,8 @@
 ---
 title: CRUD
+series: core-arch
+seriesOrder: 5
+description: In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…
 ---
 
 ::: tip

@@ -5,13 +5,13 @@
   <div class="brand-container">
     <div class="gold-sponsors">
       <div v-for="brand in goldSponsors" v-show="shouldShowSponsor(brand)" class="brand-item gold"
-        @click="openSponsorLink(brand.href, '_blank')">
+        :style="{ aspectRatio: goldRatio }" @click="openSponsorLink(brand.href, '_blank')">
         <SponsorMedia :src="brand.link" :alt="brand.alt" :ink="brand.ink" />
       </div>
     </div>
     <div class="general-sponsors">
       <div v-for="brand in generalSponsors" v-show="shouldShowSponsor(brand)" class="brand-item"
-        @click="openSponsorLink(brand.href, '_blank')">
+        :style="{ aspectRatio: silverRatio }" @click="openSponsorLink(brand.href, '_blank')">
         <SponsorMedia :src="brand.link" :alt="brand.alt" :ink="brand.ink" />
       </div>
     </div>
@@ -29,12 +29,17 @@ import {
   goldSponsors,
   openSponsorLink,
   shouldShowSponsor,
+  getBoothAspectRatioCss,
 } from "../data/sponsors";
 import { useI18n } from "../composables/useI18n";
 import SponsorMedia from "./SponsorMedia.vue";
 
 const { t, withLocale } = useI18n();
 const localeSponsorUrl = computed(() => withBase(withLocale('/sponsors.html')));
+
+// 金牌 7:3、银牌 5:3，比例统一由 boothAspectRatio 控制
+const goldRatio = getBoothAspectRatioCss('gold');
+const silverRatio = getBoothAspectRatioCss('silver');
 
 const shouldShowExtraBecomeSponsor = computed(() => {
   return (goldSponsors.filter(brand => shouldShowSponsor(brand)).length +
@@ -77,7 +82,6 @@ const shouldShowExtraBecomeSponsor = computed(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 66px;
   overflow: hidden;
   transition: outline-color 0.3s ease;
   position: relative;
@@ -86,10 +90,6 @@ const shouldShowExtraBecomeSponsor = computed(() => {
 .brand-item:hover {
   outline: 1px solid var(--vp-c-brand);
   outline-offset: -1px;
-}
-
-.brand-item.gold {
-  height: 96px;
 }
 
 .brand-text {

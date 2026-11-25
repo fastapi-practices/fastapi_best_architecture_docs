@@ -1,5 +1,6 @@
 ---
 title: Tech Stack
+description: fba uses mainstream frameworks. We pursue and embrace new technologies, and keep updating and following them closely.
 ---
 
 fba uses mainstream frameworks. We pursue and embrace new technologies, and keep updating and following them closely.

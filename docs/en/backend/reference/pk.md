@@ -1,5 +1,6 @@
 ---
 title: Primary Key
+description: fba provides two options for database primary keys — traditional mode (auto-increment ID) and the Snowflake algorithm (Snowflake ID)
 ---
 
 fba provides two options for database primary keys: traditional mode (auto-increment ID) and the Snowflake algorithm (Snowflake ID). ==We use auto-increment ID as the default primary-key declaration globally=={.note}

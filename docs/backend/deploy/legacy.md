@@ -1,5 +1,6 @@
 ---
 title: 传统部署
+description: 传统部署方式：在没有容器环境时，使用 Nginx 与 Supervisor 手动部署 fba 服务。
 ---
 
 ::: note

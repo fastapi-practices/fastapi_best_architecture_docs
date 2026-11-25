@@ -3,7 +3,8 @@ title: How to Write Custom Middleware in FastAPI
 createTime: 2024-10-31 18:30
 tags:
   - FastAPI
-permalink: /blog/sj92xxdl/
+permalink: /en/blog/bc69acsi/
+description: Before writing middleware, we need a basic understanding of it.
 ---
 
 Before writing middleware, we need a basic understanding of it.

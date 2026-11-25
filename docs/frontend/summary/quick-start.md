@@ -1,5 +1,6 @@
 ---
 title: 快速开始
+description: 前端工程基于 Vben Admin monorepo，pnpm dev 会通过 turbo-run 在终端中选择需要启动的应用
 ---
 
 ::: caution

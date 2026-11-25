@@ -1,5 +1,8 @@
 ---
 title: 接口响应
+series: core-arch
+seriesOrder: 7
+description: 我们为 fba 开发了十分灵活且健全的接口响应系统，它同时适用于任何 FastAPI 应用
 ---
 
 我们为 fba 开发了十分灵活且健全的接口响应系统，它同时适用于任何 FastAPI 应用

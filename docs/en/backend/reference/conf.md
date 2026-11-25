@@ -1,5 +1,6 @@
 ---
 title: Configuration
+description: fba configuration lives in backend/core/conf.py. All application and plugin settings should be placed in this file
 ---
 
 ::: tip

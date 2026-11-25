@@ -1,5 +1,6 @@
 ---
 title: 多租户
+description: 完整租户能力可关注 tenant 插件，插件能力和接入方式以插件 README 为准。常见租户插件通常会提供：
 ---
 
 ::: caution

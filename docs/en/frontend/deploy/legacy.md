@@ -1,5 +1,6 @@
 ---
 title: Traditional Deployment
+description: Frontend traditional deployment — host the bundled frontend assets with Nginx.
 ---
 
 ::: steps

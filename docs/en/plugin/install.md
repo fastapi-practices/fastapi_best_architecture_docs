@@ -1,5 +1,6 @@
 ---
 title: Plugin Installation
+description: Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.
 ---
 
 ::: tip

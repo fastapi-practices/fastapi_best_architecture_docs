@@ -1,5 +1,6 @@
 ---
 title: Prompt
+description: Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.
 ---
 
 Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.

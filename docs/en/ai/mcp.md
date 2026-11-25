@@ -1,5 +1,6 @@
 ---
 title: MCP
+description: Introduction to MCP Website — ace
 ---
 
 [Introduction to MCP](../blog/claude-ai-ecosystem.md){.read-more}

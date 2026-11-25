@@ -3,7 +3,8 @@ title: How to Customize Exceptions in FastAPI
 createTime: 2025-01-26 16:43
 tags:
   - FastAPI
-permalink: /blog/6b7bmjpp/
+permalink: /en/blog/vt1onthd/
+description: We carefully designed a global exception interceptor for fba. It automatically intercepts all exceptions and returns them in a standardized response f…
 ---
 
 We carefully designed a global exception interceptor for fba. It automatically intercepts all exceptions and returns them in a standardized response format.

@@ -1,5 +1,8 @@
 ---
 title: Service
+series: core-arch
+seriesOrder: 4
+description: The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…
 ---
 
 ::: tip

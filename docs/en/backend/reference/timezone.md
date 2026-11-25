@@ -1,5 +1,6 @@
 ---
 title: Timezone
+description: We carefully designed a unified global timezone. Changing the global timezone is now simple — just update the timezone setting in backend/core/conf.py.
 ---
 
 We carefully designed a unified global timezone. Changing the global timezone is now simple: just update the timezone setting in `backend/core/conf.py`.

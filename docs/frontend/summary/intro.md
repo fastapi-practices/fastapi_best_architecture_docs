@@ -1,5 +1,6 @@
 ---
 title: 介绍
+description: 基于 Vben Admin（Ant Design Vue Next）构建的 fastapi-best-architecture 前端实施，前端工程为 monor…
 ---
 
 基于 Vben Admin（Ant Design Vue Next）构建的 fastapi-best-architecture 前端实施，前端工程为 monorepo 结构，实际业务应用位于

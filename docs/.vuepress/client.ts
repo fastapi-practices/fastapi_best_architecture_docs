@@ -10,6 +10,7 @@ import GitEmoji from "./components/GitEmoji.vue";
 import FbaSkillInstall from "./components/FbaSkillInstall.vue";
 import HeroTitleParticles from './components/HeroTitleParticles.vue';
 import HomeSponsor from './components/HomeSponsor.vue';
+import LatestPosts from './components/LatestPosts.vue';
 import PluginMarketplace from "./components/PluginMarketplace.vue";
 import Pricing from "./components/Pricing.vue";
 import PrivacyPolicy from "./components/PrivacyPolicy.vue";
@@ -30,6 +31,7 @@ export default defineClientConfig({
         app.component('FbaSkillInstall', FbaSkillInstall)
         app.component('GitEmoji', GitEmoji)
         app.component('HomeSponsor', HomeSponsor)
+        app.component('LatestPosts', LatestPosts)
         app.component('PluginMarketplace', PluginMarketplace)
         app.component('Pricing', Pricing)
         app.component('PrivacyPolicy', PrivacyPolicy)

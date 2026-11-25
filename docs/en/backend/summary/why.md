@@ -1,5 +1,6 @@
 ---
 title: Why Choose Us?
+description: Our goal is a backend architecture you can ship directly — so developers can move into business work quickly, and also learn engineering practices aro…
 ---
 
 > [!TIP]

@@ -1,5 +1,6 @@
 ---
 title: Multi-Tenancy
+description: For full tenant capabilities, see the tenant plugin. Plugin features and integration steps follow the plugin README
 ---
 
 ::: caution

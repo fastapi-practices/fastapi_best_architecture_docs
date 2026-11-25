@@ -1,5 +1,8 @@
 ---
 title: CRUD
+series: core-arch
+seriesOrder: 5
+description: 我们在 fba 中使用 sqlalchemy-crud-plus 作为数据库操作基类， 它是一款由我们自主构建的基于 SQLAlchemy 2.0 的高级异步…
 ---
 
 ::: tip

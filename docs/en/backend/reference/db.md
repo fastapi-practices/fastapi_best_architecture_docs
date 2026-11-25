@@ -1,5 +1,6 @@
 ---
 title: Database Configuration
+description: Before v2.0.0, fba supported both PostgreSQL and MySQL and switched between them through DATABASE_TYPE
 ---
 
 ::: warning

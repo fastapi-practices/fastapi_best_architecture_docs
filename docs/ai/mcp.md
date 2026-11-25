@@ -1,5 +1,6 @@
 ---
 title: MCP
+description: MCP 介绍 官网：ace
 ---
 
 [MCP 介绍](../blog/claude-ai-ecosystem.md){.read-more}

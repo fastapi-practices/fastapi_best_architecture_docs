@@ -1,5 +1,6 @@
 ---
 title: Rate Limiting
+description: In modern web development, API rate limiting is an important mechanism for protecting backend services, preventing resource abuse, and ensuring servic…
 ---
 
 In modern web development, API rate limiting is an important mechanism for protecting backend services, preventing resource abuse, and ensuring service stability. We have a historical discussion on this topic if you are interested: [#70](https://github.com/fastapi-practices/fastapi-best-architecture/discussions/70)

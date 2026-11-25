@@ -3,7 +3,8 @@ title: Complete Guide to Pydantic Field Validation
 createTime: 2026-1-18 22:30
 tags:
   - Pydantic
-permalink: /blog/cbvoejtq/
+permalink: /en/blog/zmrwdlky/
+description: These are the most common simple constraints, passed directly to Field.
 ---
 
 ## Built-in Constraint Parameters

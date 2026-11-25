@@ -1,5 +1,6 @@
 ---
 title: 数据库配置
+description: 在 v2.0.0 之前，fba 同时支持 PostgreSQL 和 MySQL，并通过 DATABASE_TYPE 切换数据库；该配置项与 sql/mysql…
 ---
 
 ::: warning

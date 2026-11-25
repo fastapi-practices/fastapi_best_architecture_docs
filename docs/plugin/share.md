@@ -1,5 +1,8 @@
 ---
 title: 插件分享
+series: plugin-dev
+seriesOrder: 3
+description: 想要将插件与他人分享，您必须为此创建一个公开的 GitHub 仓库
 ---
 
 想要将插件与他人分享，您必须为此创建一个公开的 GitHub 仓库

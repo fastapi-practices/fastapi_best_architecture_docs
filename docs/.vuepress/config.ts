@@ -48,5 +48,6 @@ export default defineUserConfig({
             },
         },
     }),
-    shouldPrefetch: false,
+    // 预取站内链接，翻页 / 跳转更顺畅
+    shouldPrefetch: true,
 })

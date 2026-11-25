@@ -1,5 +1,6 @@
 ---
 title: Socket.IO
+description: FastAPI 已经可以直接使用 WebSocket。fba 仍然集成 Socket.IO，是因为它在事件模型、自动重连、房间、广播和客户端生态方面提供了更完整…
 ---
 
 ## 为什么不用 ws

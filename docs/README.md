@@ -4,11 +4,16 @@ home: true
 title: fba | FastAPI Best Architecture
 watermark: false
 signDown: true
+head:
+  - - title
+    - {}
+    - fba | FastAPI Best Architecture
 config:
   - type: hero
-    background: tint-plate
     full: true
-    tintPlate: 240
+    effect: tint-plate
+    effectConfig:
+      rgb: 240
     hero:
       name: FastAPI Best Architecture
       tagline: 企业级后端架构解决方案
@@ -57,6 +62,8 @@ config:
         icon: ph:cloud-arrow-up-duotone
         details: Docker Compose 编排就位，PostgreSQL 生产可用
         link: /backend/deploy/Docker
+  - type: LatestPosts
+    count: 6
   - type: ProjectStats
   - type: Testimonials
   - type: custom

@@ -1,5 +1,6 @@
 ---
 title: Quick Start
+description: This project supports GitHub template repositories. You can create a non-fork personal repository
 ---
 
 ::: caution

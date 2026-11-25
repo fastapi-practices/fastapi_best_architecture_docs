@@ -1,7 +1,7 @@
 {
   "name": "fastapi_best_architecture_docs",
   "version": "1.0.0",
-  "description": "fastapi_best_architecture 官方文档",
+  "description": "fastapi_best_architecture（fba）官方文档",
   "main": "index.js",
   "scripts": {
     "dev": "vuepress dev docs",
@@ -17,17 +17,17 @@
   "author": "wu-clan",
   "license": "MIT",
   "devDependencies": {
-    "@vuepress/bundler-vite": "^2.0.0-rc.31",
-    "@vuepress/plugin-baidu-analytics": "^2.0.0-rc.135",
-    "vue": "^3.5.44",
-    "vuepress": "^2.0.0-rc.31",
-    "vuepress-plugin-md-power": "^1.0.0-rc.214",
-    "vuepress-theme-plume": "^1.0.0-rc.214"
+    "@vuepress/bundler-vite": "^2.0.0-rc.32",
+    "@vuepress/plugin-baidu-analytics": "^2.0.0-rc.139",
+    "vue": "^3.5.46",
+    "vuepress": "^2.0.0-rc.32",
+    "vuepress-plugin-md-power": "^1.0.0-rc.219",
+    "vuepress-theme-plume": "^1.0.0-rc.219"
   },
   "dependencies": {
-    "@iconify/json": "^2.2.548",
+    "@iconify/json": "^2.2.561",
     "@vueuse/core": "^14.4.0",
     "mermaid": "^11.17.2",
-    "swiper": "^14.3.0"
+    "swiper": "^14.4.0"
   }
 }

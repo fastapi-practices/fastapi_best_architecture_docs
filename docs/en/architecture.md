@@ -1,5 +1,6 @@
 ---
 title: Architecture
+description: A common structure looks like this — Because the frontend project is large, we currently use a frontend-backend split (separate repositories)
 ---
 
 ## Project Structure

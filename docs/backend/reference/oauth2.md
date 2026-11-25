@@ -1,5 +1,6 @@
 ---
 title: OAuth 2.0
+description: 我们在 fba 中使用 fastapi-oauth20 集成 OAuth 2.0，您可以在 backend/plugin/oauth2 目录中查看我们的官方实现…
 ---
 
 我们在 fba 中使用 [fastapi-oauth20](https://github.com/fastapi-practices/fastapi-oauth20) 集成 OAuth 2.0，您可以在

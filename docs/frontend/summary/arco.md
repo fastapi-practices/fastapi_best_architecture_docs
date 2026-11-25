@@ -3,6 +3,7 @@ title: Arco Design Pro 实验性实施
 badge:
   text: 已弃用
   type: danger
+description: 我们已于 2025 年 3 月 29 日对 Arco 仓库进行封存，此后它将不再接收任何更新。
 ---
 
 <p style="color: red;">此版本已停止更新和维护！相关代码仓库已封存！</p>

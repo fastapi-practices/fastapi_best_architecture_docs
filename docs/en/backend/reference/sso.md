@@ -1,5 +1,6 @@
 ---
 title: SSO
+description: SSO (Single Sign-On) is an authentication mechanism that lets users log in once and access multiple related systems or applications without re-enterin…
 ---
 
 SSO (Single Sign-On) is an authentication mechanism that lets users log in once and access multiple related systems or applications without re-entering credentials.

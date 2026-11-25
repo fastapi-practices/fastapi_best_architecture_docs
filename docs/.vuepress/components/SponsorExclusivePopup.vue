@@ -6,7 +6,7 @@
       {{ hasBrand ? t('sponsorHome.exclusive') : t('sponsorHome.emptyLabel') }}
     </span>
 
-    <span class="sh-pop-body">
+    <span class="sh-pop-body" :style="{ aspectRatio: exclusiveRatio }">
       <SponsorMedia v-if="hasBrand" :src="homeSponsor.link" :alt="homeSponsor.alt" :ink="homeSponsor.ink" fit="cover"
         loading="eager" />
       <span v-else class="sh-pop-cta">
@@ -21,13 +21,15 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { withBase } from 'vuepress/client'
-import { homeSponsor, shouldShowSponsor } from '../data/sponsors'
+import { homeSponsor, shouldShowSponsor, getBoothAspectRatioCss } from '../data/sponsors'
 import { useI18n } from '../composables/useI18n'
 import GradientText from './bits/GradientText.vue'
 import SponsorMedia from './SponsorMedia.vue'
 
 const { t, withLocale } = useI18n()
 const hasBrand = computed(() => shouldShowSponsor(homeSponsor))
+// 独家展位素材比例为 7:3
+const exclusiveRatio = getBoothAspectRatioCss('exclusive')
 const sponsorHref = computed(() => withBase(withLocale('/sponsors.html')))
 const targetHref = computed(() => hasBrand.value
   ? homeSponsor.href || sponsorHref.value
@@ -103,7 +105,7 @@ const isExternal = computed(() => hasBrand.value && /^https?:/.test(targetHref.v
 .sh-pop-body {
   position: relative;
   width: 100%;
-  aspect-ratio: 7 / 3;
+  /* 独家展位素材为 7:3 横版图，比例由 boothAspectRatio 统一控制 */
   border-radius: 10px;
   background: linear-gradient(135deg, rgba(0, 148, 133, 0.08), rgba(124, 58, 237, 0.08));
   display: flex;

@@ -1,5 +1,8 @@
 ---
 title: Router
+series: core-arch
+seriesOrder: 3
+description: Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4
 ---
 
 ::: tip

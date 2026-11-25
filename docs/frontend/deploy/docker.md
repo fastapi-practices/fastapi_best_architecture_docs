@@ -1,5 +1,6 @@
 ---
 title: Docker 部署
+description: 前端 Docker 部署：使用 Docker Compose 打包并部署 Vben Admin 前端工程。
 ---
 
 ::: warning

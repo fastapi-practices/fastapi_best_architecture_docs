@@ -1,5 +1,6 @@
 ---
 title: Overview
+description: Enterprise-grade backend architecture solution built with FastAPI
 ---
 
 Enterprise-grade backend architecture solution built with FastAPI

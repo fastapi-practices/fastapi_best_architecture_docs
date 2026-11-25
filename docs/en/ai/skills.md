@@ -1,5 +1,6 @@
 ---
 title: Skills
+description: Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…
 ---
 
 [Introduction to Skills](../blog/claude-ai-ecosystem.md){.read-more}

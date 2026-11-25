@@ -1,5 +1,6 @@
 ---
 title: Docker Deployment
+description: Frontend Docker deployment — build and serve the Vben Admin frontend with Docker Compose.
 ---
 
 ::: warning

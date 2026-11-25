@@ -1,5 +1,8 @@
 ---
 title: Plugin Development
+series: plugin-dev
+seriesOrder: 2
+description: If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…
 ---
 
 ::: tip
