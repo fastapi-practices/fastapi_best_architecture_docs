@@ -469,6 +469,9 @@ const getInstallUrl = (path: string): string => {
 
 const buildInstallCommand = (plugin: PluginItem): string => {
   const args = ['fba', 'add', '--repo-url', plugin.git.url]
+  if (getPluginType(plugin.git.path) === 'backend') {
+    args.push('--dry-run')
+  }
   if (getPluginType(plugin.git.path) === 'frontend') {
     args.push('--frontend')
   }
