@@ -69,6 +69,48 @@ The ZIP filename becomes the plugin directory name. Prefer matching the plugin o
 For private repositories, embed a token in the URL for authentication: `https://<TOKEN>@github.com/username/private-repo.git`
 :::
 
+## Pre-install Check
+
+`fba add` supports the `--dry-run` option: it checks the plugin installation conditions without installing the plugin.
+
+```shell:no-line-numbers
+fba add --path /path/to/plugin.zip --dry-run
+fba add --repo-url https://github.com/username/plugin.git --dry-run
+```
+
+The check only parses the plugin files and validates the installation prerequisites. It **does not install the plugin, does not execute plugin code, and does not modify project files**.
+
+Check items:
+
+| Item | Description |
+| --- | --- |
+| Plugin manifest | Whether `plugin.toml` exists and can be parsed |
+| fba version compatibility | Whether the declared `fba_version` range matches the current fba version |
+| Manifest field validation | Whether the manifest fields comply with the plugin specification |
+| Plugin structure | Whether required files such as `README.md` and `__init__.py` are present |
+| Installation state | Whether the plugin is already installed |
+| Plugin dependencies | Whether the plugins declared in `depends_on` are already installed |
+| SQL scripts | Whether the initialization and destroy scripts under `sql/postgresql` are complete when the plugin owns tables |
+| Environment variables | Whether `.env.example` is provided |
+| Requirements | Whether `requirements.txt` is provided |
+| Table conflicts | Whether the plugin model tables duplicate existing tables |
+| Menu and permission conflicts | Whether the plugin menu names and permission identifiers duplicate existing menus |
+| Route conflicts | Whether the plugin routes duplicate existing API paths |
+
+The result is printed as a table, marking every item as passed or not passed with an explanation. When all items pass, the matching install command is printed; when any item fails, the command exits with a non-zero status code.
+
+::: tip
+Table, menu, permission, and route conflict detection is a static analysis over the current project source code. It does not require a database connection, so you can run it repeatedly before installing.
+:::
+
+::: warning
+The `--dry-run` check is not available for frontend plugins.
+:::
+
+::: note
+`--dry-run` only performs the check, so it is not restricted by the "plugin installation is only available in the development environment" rule and can run in any environment.
+:::
+
 ## Frontend
 
 :::: tabs

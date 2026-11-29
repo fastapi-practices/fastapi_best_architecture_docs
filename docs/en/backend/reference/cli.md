@@ -12,3 +12,13 @@ fba includes a convenient CLI. After installing dependencies, try `fba -h` or `f
 ::: window img
 ![cli](/images/cli.png)
 :::
+
+## Plugin Installation Check
+
+`fba add` provides the `--dry-run` option, which checks the plugin installation conditions without installing the plugin.
+
+```shell:no-line-numbers
+fba add --path /path/to/plugin.zip --dry-run
+```
+
+See [Plugin Installation](../../plugin/install.md#pre-install-check) for the check items and usage details.

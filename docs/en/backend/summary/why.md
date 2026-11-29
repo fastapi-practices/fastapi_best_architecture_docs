@@ -71,3 +71,6 @@ While creating and iterating fba, we also extracted some independent packages. T
 :::
 
 ## Slim Edition
+
+Although fba keeps coupling as low as possible, the full edition still ships many modules. If you only need a minimal
+architecture, use the slim edition. See [Slim Edition](./slim.md) for details.

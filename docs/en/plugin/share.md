@@ -82,6 +82,10 @@ Before publishing a plugin, confirm it meets these requirements:
 - `README.md` should cover configuration, usage, uninstallation, and feedback channels
 - The plugin should not silently modify core files of the main project
 
+::: tip
+Run `fba add --repo-url <plugin repository URL> --dry-run` to validate the plugin installation conditions. See [Plugin Installation](./install.md#pre-install-check) for the check items.
+:::
+
 You can use the [Plugin task](../ai/prompt.md#plugin-task) prompt to have an AI agent run the pre-publish checks. Git and GitHub write operations still require separate approval.
 
 ::: tip
