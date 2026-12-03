@@ -1,0 +1,78 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Three-Layer Architecture Walkthrough",
+  "home_page_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/series/core-arch/",
+  "feed_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/series/core-arch/feed.json",
+  "description": "A complete walk through the fba three-layer workflow: Model → Schema → Router → Service → CRUD → Pagination → Response",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "wu-clan"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html",
+      "title": "Model",
+      "summary": "Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.",
+      "content_text": "Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html",
+      "title": "schema",
+      "summary": "In fba, Schema has been heavily customized. See — backend\\common\\schema.py",
+      "content_text": "In fba, Schema has been heavily customized. See — backend\\common\\schema.py",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html",
+      "title": "Router",
+      "summary": "Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4",
+      "content_text": "Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html",
+      "title": "Service",
+      "summary": "The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…",
+      "content_text": "The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…",
+      "date_published": "2026-11-11T02:48:34+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html",
+      "title": "CRUD",
+      "summary": "In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…",
+      "content_text": "In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pagination.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pagination.html",
+      "title": "Pagination",
+      "summary": "fba wraps unified pagination on top of fastapi-pagination. The core implementation lives in backend/common/pagination.py.",
+      "content_text": "fba wraps unified pagination on top of fastapi-pagination. The core implementation lives in backend/common/pagination.py.",
+      "date_published": "2024-12-18T15:27:56+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html",
+      "title": "API Response",
+      "summary": "We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.",
+      "content_text": "We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    }
+  ]
+}

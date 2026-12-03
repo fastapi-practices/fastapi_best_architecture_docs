@@ -1,0 +1,97 @@
+# FastAPI Best Architecture
+
+> Enterprise-grade backend architecture solution built with FastAPI
+
+This file lists every section of the fba documentation, so large language models can fetch the content they need.
+
+## Table of Contents
+
+### Blog
+
+- [Claude Agentic Ecosystem Guide](/fastapi_best_architecture_docs/en/blog/4l7pf9p3/index.md): Claude's agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…
+- [How to Authorize with a Custom Header Token in FastAPI](/fastapi_best_architecture_docs/en/blog/bb865lbr/index.md): In FastAPI's advanced security tutorials, two authorization approaches are introduced — OAuth2 scopes and HTTP Basic Auth
+- [How to Write Custom Middleware in FastAPI](/fastapi_best_architecture_docs/en/blog/bc69acsi/index.md): Before writing middleware, we need a basic understanding of it.
+- [ChatGPT, Work and Codex in One Minute](/fastapi_best_architecture_docs/en/blog/c5a9tqlc/index.md): ChatGPT can already read files, browse the web and call tools through MCP — so why split it into Chat, Work and Codex? The core difference is how much work you want AI to take on, and what really separates the three is the sandbox and the execution loop behind them.
+- [ContextVar: Context Management for Async Programming](/fastapi_best_architecture_docs/en/blog/cyy4b8ki/index.md): In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…
+- [Migrating FastAPI from Physical Delete to Logical Delete](/fastapi_best_architecture_docs/en/blog/fkfs0m05/index.md): In admin systems, delete is rarely a simple delete from table where id = ?.
+- [Why fba Uses JWT Auth Middleware in FastAPI](/fastapi_best_architecture_docs/en/blog/ibigfps6/index.md): Security authentication is essential when building modern web apps. Let's look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…
+- [Git: Add Emoji to Commit Messages](/fastapi_best_architecture_docs/en/blog/k3f62hi5/index.md): Emojis supported in git commit messages.
+- [How to Add Operator Info in FastAPI](/fastapi_best_architecture_docs/en/blog/lib1a43h/index.md): In common admin systems you often see fields like created-by and updated-by. How are they implemented? Below is how we integrate operator info in fba.
+- [Typing Cast: An Escape Hatch for Static Type Safety](/fastapi_best_architecture_docs/en/blog/ua3f4clw/index.md): Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on
+- [How to Customize Exceptions in FastAPI](/fastapi_best_architecture_docs/en/blog/vt1onthd/index.md): We carefully designed a global exception interceptor for fba. It automatically intercepts all exceptions and returns them in a standardized response f…
+- [Complete Guide to Pydantic Field Validation](/fastapi_best_architecture_docs/en/blog/zmrwdlky/index.md): These are the most common simple constraints, passed directly to Field.
+- [Agent vs Bot: What Is the Difference?](/fastapi_best_architecture_docs/en/blog/zq2pirmy/index.md): An Agent is a freelance contractor you brief from scratch every time; a Bot is a full-time employee who arrives with a mission, permissions, memory and skills. This post explains the execution model, context lifetime and capability accumulation behind that analogy — and why Bot is, in the end, a commercial packaging concept.
+
+### Backend
+
+- [Overview](/fastapi_best_architecture_docs/en/backend/summary/intro.md): Enterprise-grade backend architecture solution built with FastAPI
+- [Why Choose Us?](/fastapi_best_architecture_docs/en/backend/summary/why.md): Our goal is a backend architecture you can ship directly — so developers can move into business work quickly, and also learn engineering practices aro…
+- [Quick Start](/fastapi_best_architecture_docs/en/backend/summary/quick-start.md): This project supports GitHub template repositories. You can create a non-fork personal repository
+- [Slim Edition](/fastapi_best_architecture_docs/en/backend/summary/slim.md): The FastAPI Best Architecture slim edition is built as a Copier template: it keeps the core layering and a minimal runnable codebase while feature switches trim unneeded modules.
+- [Architecture](/fastapi_best_architecture_docs/en/architecture.md): A common structure looks like this — Because the frontend project is large, we currently use a frontend-backend split (separate repositories)
+- [vscode](/fastapi_best_architecture_docs/en/backend/ide/vscode.md): Visual Studio Code website If you want to debug fba in VS Code, create a .vscode/launch.json file and add the following configuration
+- [Model](/fastapi_best_architecture_docs/en/backend/reference/model.md): Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.
+- [schema](/fastapi_best_architecture_docs/en/backend/reference/schema.md): In fba, Schema has been heavily customized. See — backend\common\schema.py
+- [Router](/fastapi_best_architecture_docs/en/backend/reference/router.md): Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4
+- [Service](/fastapi_best_architecture_docs/en/backend/reference/service.md): The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…
+- [CRUD](/fastapi_best_architecture_docs/en/backend/reference/CRUD.md): In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…
+- [Pagination](/fastapi_best_architecture_docs/en/backend/reference/pagination.md): fba wraps unified pagination on top of fastapi-pagination. The core implementation lives in backend/common/pagination.py.
+- [API Response](/fastapi_best_architecture_docs/en/backend/reference/response.md): We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.
+- [Database Configuration](/fastapi_best_architecture_docs/en/backend/reference/db.md): Before v2.0.0, fba supported both PostgreSQL and MySQL and switched between them through DATABASE_TYPE
+- [Primary Key](/fastapi_best_architecture_docs/en/backend/reference/pk.md): fba provides two options for database primary keys — traditional mode (auto-increment ID) and the Snowflake algorithm (Snowflake ID)
+- [Transactions](/fastapi_best_architecture_docs/en/backend/reference/transaction.md): By default, if you set the database engine parameter echo to True, you will see that transactions are always opened — even for query statements
+- [Cache](/fastapi_best_architecture_docs/en/backend/reference/cache.md): fba uses fastapi-redis-sdk (imported as redis_fastapi) for caching, and reuses the project's own Redis connection pool
+- [Timezone](/fastapi_best_architecture_docs/en/backend/reference/timezone.md): We carefully designed a unified global timezone. Changing the global timezone is now simple — just update the timezone setting in backend/core/conf.py.
+- [Internationalization](/fastapi_best_architecture_docs/en/backend/reference/i18n.md): In modern web development, internationalization is usually a frontend concern
+- [Rate Limiting](/fastapi_best_architecture_docs/en/backend/reference/limit.md): In modern web development, API rate limiting is an important mechanism for protecting backend services, preventing resource abuse, and ensuring servic…
+- [JWT](/fastapi_best_architecture_docs/en/backend/reference/jwt.md): We wrote a JWT authorization middleware so every request can be authorized automatically
+- [RBAC](/fastapi_best_architecture_docs/en/backend/reference/RBAC.md): We implemented easy RBAC integration through custom dependency components that work with FastAPI Depends.
+- [CORS](/fastapi_best_architecture_docs/en/backend/reference/CORS.md): When integrating frontend and backend projects or deploying to a server, you will often hit cross-origin issues
+- [OAuth 2.0](/fastapi_best_architecture_docs/en/backend/reference/oauth2.md): In fba we integrate OAuth 2.0 with fastapi-oauth20. You can find our official implementation example under backend/plugin/oauth2.
+- [SSO](/fastapi_best_architecture_docs/en/backend/reference/sso.md): SSO (Single Sign-On) is an authentication mechanism that lets users log in once and access multiple related systems or applications without re-enterin…
+- [Data Permission](/fastapi_best_architecture_docs/en/backend/reference/data-permission.md): Data permission is designed to attach permissions to data. Common implementations include "own data only", "department data only", and so on
+- [Multi-Tenancy](/fastapi_best_architecture_docs/en/backend/reference/tenant.md): For full tenant capabilities, see the tenant plugin. Plugin features and integration steps follow the plugin README
+- [celery](/fastapi_best_architecture_docs/en/backend/reference/celery.md): Celery is a mature distributed task queue in the Python ecosystem. It has many concepts and can be hard to grasp at first, so this page explains its c…
+- [Socket.IO](/fastapi_best_architecture_docs/en/backend/reference/socketio.md): FastAPI already supports WebSocket directly. fba still integrates Socket.IO because it provides a more complete package around event models, automatic…
+- [Configuration](/fastapi_best_architecture_docs/en/backend/reference/conf.md): fba configuration lives in backend/core/conf.py. All application and plugin settings should be placed in this file
+- [CLI](/fastapi_best_architecture_docs/en/backend/reference/cli.md): fba includes a convenient CLI. After installing dependencies, try fba -h or fba --help in the terminal for more information.
+- [CLI](/fastapi_best_architecture_docs/en/cli.md): This CLI differs slightly from the backend built-in CLI. It targets full-stack frontend and backend projects.
+- [Docker Deployment](/fastapi_best_architecture_docs/en/backend/deploy/Docker.md): Local deployment is meant to quickly provide a local API service.
+- [Traditional Deployment](/fastapi_best_architecture_docs/en/backend/deploy/legacy.md): Traditional deployment — run fba with Nginx and Supervisor when containers are not available.
+
+### Plugins
+
+- [Preface](/fastapi_best_architecture_docs/en/plugin/before.md): Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.
+- [Plugin Development](/fastapi_best_architecture_docs/en/plugin/dev.md): If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…
+- [Sharing Plugins](/fastapi_best_architecture_docs/en/plugin/share.md): To share a plugin with others, you must create a public GitHub repository for it.
+- [Plugin Installation](/fastapi_best_architecture_docs/en/plugin/install.md): Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.
+
+### Frontend
+
+- [Introduction](/fastapi_best_architecture_docs/en/frontend/summary/intro.md): A fastapi-best-architecture frontend implementation built on Vben Admin (Ant Design Vue Next)
+- [Quick Start](/fastapi_best_architecture_docs/en/frontend/summary/quick-start.md): The frontend is based on the Vben Admin monorepo; pnpm dev uses turbo-run to let you pick the app to start in the terminal
+- [Docker Deployment](/fastapi_best_architecture_docs/en/frontend/deploy/docker.md): Frontend Docker deployment — build and serve the Vben Admin frontend with Docker Compose.
+- [Traditional Deployment](/fastapi_best_architecture_docs/en/frontend/deploy/legacy.md): Frontend traditional deployment — host the bundled frontend assets with Nginx.
+
+### AI
+
+- [Skills](/fastapi_best_architecture_docs/en/ai/skills.md): Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…
+- [MCP](/fastapi_best_architecture_docs/en/ai/mcp.md): Introduction to MCP Website — ace
+- [Prompt](/fastapi_best_architecture_docs/en/ai/prompt.md): Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.
+- [LLMs.txt](/fastapi_best_architecture_docs/en/ai/llms.md): This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.
+
+### Others
+
+- [fba | FastAPI Best Architecture](/fastapi_best_architecture_docs/en/index.md)
+- [Community Open Source](/fastapi_best_architecture_docs/en/community-open-source.md): The author is waiting eagerly for your contributions 🥹 — this is your show time!
+- [Arco Design Pro Experimental Implementation](/fastapi_best_architecture_docs/en/frontend/summary/arco.md): On March 29, 2025, we archived the Arco repository. It will no longer receive any updates
+- [Community](/fastapi_best_architecture_docs/en/group.md): Interact with the fba author via their homepage The Discord community is our technical discussion platform — a vibrant open-source group for developer…
+- [Join the Team](/fastapi_best_architecture_docs/en/join.md): The growth of FastAPI Practices and its ecosystem depends on the open-source community
+- [Plugin Marketplace](/fastapi_best_architecture_docs/en/marketplace.md): fba plugin marketplace — community and official plugins, searchable by type and tag, with one-click install commands.
+- [Free forever · Support fba](/fastapi_best_architecture_docs/en/pricing.md): fba is MIT licensed and free for all features; sponsorship is voluntary support for maintenance and unlocks community identity.
+- [Privacy Policy](/fastapi_best_architecture_docs/en/privacy-policy.md): This Privacy Policy is issued by wu-clan / FastAPI Practices (“we”, “us”) for the official fba (FastAPI Best Architecture) documentation website
+- [FAQ](/fastapi_best_architecture_docs/en/questions.md): Star farming? Absolutely not. No matter the project, we firmly reject such dishonest behavior.
+- [Become an fba Sponsor](/fastapi_best_architecture_docs/en/sponsors.md): Sponsor fba — honorary sponsorship and brand booths, covering the docs site, GitHub README and CLI startup page.
+- [Tech Stack](/fastapi_best_architecture_docs/en/stack.md): fba uses mainstream frameworks. We pursue and embrace new technologies, and keep updating and following them closely.
+- [FastAPI Practices](/fastapi_best_architecture_docs/en/team.md): Behind the growth of FastAPI Practices and its ecosystem is a team of open-source community members. We hold every team member and every follower in high regard; we welcome every open-source partner to join us
+- [User Registry](/fastapi_best_architecture_docs/en/users.md): fba user registry — register the project or organization you are building with fba.

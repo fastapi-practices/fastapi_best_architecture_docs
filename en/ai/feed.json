@@ -1,0 +1,51 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "AI",
+  "home_page_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/",
+  "feed_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/feed.json",
+  "description": "Enterprise-grade backend architecture solution built with FastAPI",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "wu-clan"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html",
+      "title": "LLMs.txt",
+      "summary": "This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.",
+      "content_text": "This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html",
+      "title": "MCP",
+      "summary": "Introduction to MCP Website — ace",
+      "content_text": "Introduction to MCP Website — ace",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html",
+      "title": "Skills",
+      "summary": "Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…",
+      "content_text": "Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html",
+      "title": "Prompt",
+      "summary": "Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.",
+      "content_text": "Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.",
+      "date_published": "2026-01-29T13:16:11+00:00",
+      "date_modified": "2026-12-03T16:20:39+00:00"
+    }
+  ]
+}

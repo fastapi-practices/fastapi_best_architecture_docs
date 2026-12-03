@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/plugin-dev/#feed</id>
+  <title>插件开发三部曲</title>
+  <subtitle>从插件前言、插件开发到插件分享，系统了解 fba 插件系统的完整工作流</subtitle>
+  <updated>2026-11-29T07:46:38+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/plugin-dev/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/plugin-dev/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/before.html</id>
+    <title>前言</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/before.html" />
+    <published>2025-01-23T16:07:41+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">提供一个共创平台，告别高耦合集成，让功能变得像乐高一样随意拼装</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/dev.html</id>
+    <title>插件开发</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/dev.html" />
+    <published>2025-01-23T16:07:41+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">如果应用级插件或扩展级插件符合插件开发的要求，则插件中的路由会自动注入到 FastAPI 应用中。</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/share.html</id>
+    <title>插件分享</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/share.html" />
+    <published>2025-05-14T10:06:57+00:00</published>
+    <updated>2026-11-29T07:46:38+00:00</updated>
+    <summary type="text">想要将插件与他人分享，您必须为此创建一个公开的 GitHub 仓库</summary>
+  </entry>
+</feed>

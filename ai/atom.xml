@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/#feed</id>
+  <title>AI 赋能</title>
+  <subtitle>基于 FastAPI 构建的企业级后端架构解决方案</subtitle>
+  <updated>2026-12-03T16:20:39+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/llms.html</id>
+    <title>LLMs.txt</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/llms.html" />
+    <published>2026-02-11T13:31:16+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 fba</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/prompt.html</id>
+    <title>Prompt</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/prompt.html" />
+    <published>2026-01-29T13:16:11+00:00</published>
+    <updated>2026-12-03T16:20:39+00:00</updated>
+    <summary type="text">提示词不以多取胜，而是可用性，无效的提示词反而会给 LLM 带来负担</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/mcp.html</id>
+    <title>MCP</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/mcp.html" />
+    <published>2026-01-28T09:26:33+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">MCP 介绍 官网：ace</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/skills.html</id>
+    <title>Skills</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/skills.html" />
+    <published>2026-01-28T09:26:33+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Skills 介绍 fba 技能覆盖编码风格、Service / CRUD 开发流程、分页、缓存、Celery、i18n、插件开发与分享指导，使用前先安装</summary>
+  </entry>
+</feed>

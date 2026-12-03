@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Plugins</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/</link>
+    <description>Enterprise-grade backend architecture solution built with FastAPI</description>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 29 Nov 2026 07:46:38 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Preface</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Plugin Development</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Plugin Installation</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Sharing Plugins</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>To share a plugin with others, you must create a public GitHub repository for it.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>

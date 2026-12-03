@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/#feed</id>
+  <title>AI</title>
+  <subtitle>Enterprise-grade backend architecture solution built with FastAPI</subtitle>
+  <updated>2026-12-03T16:20:39+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html</id>
+    <title>LLMs.txt</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html</id>
+    <title>MCP</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Introduction to MCP Website — ace</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html</id>
+    <title>Skills</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html</id>
+    <title>Prompt</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html" />
+    <published>2026-01-29T13:16:11+00:00</published>
+    <updated>2026-12-03T16:20:39+00:00</updated>
+    <summary type="text">Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.</summary>
+  </entry>
+</feed>

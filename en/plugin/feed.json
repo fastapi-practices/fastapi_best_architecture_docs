@@ -1,0 +1,51 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Plugins",
+  "home_page_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/",
+  "feed_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/feed.json",
+  "description": "Enterprise-grade backend architecture solution built with FastAPI",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "wu-clan"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html",
+      "title": "Preface",
+      "summary": "Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.",
+      "content_text": "Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html",
+      "title": "Plugin Development",
+      "summary": "If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…",
+      "content_text": "If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html",
+      "title": "Plugin Installation",
+      "summary": "Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.",
+      "content_text": "Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-29T07:46:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html",
+      "title": "Sharing Plugins",
+      "summary": "To share a plugin with others, you must create a public GitHub repository for it.",
+      "content_text": "To share a plugin with others, you must create a public GitHub repository for it.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-29T07:46:38+00:00"
+    }
+  ]
+}

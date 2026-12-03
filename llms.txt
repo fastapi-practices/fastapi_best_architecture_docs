@@ -1,0 +1,103 @@
+# FastAPI Best Architecture
+
+> 基于 FastAPI 构建的企业级后端架构解决方案
+
+
+
+## Alternate Language Versions
+
+- [en-US](/fastapi_best_architecture_docs/en/llms.md)
+
+本文件汇总 fba 官方文档的全部分节入口，便于大语言模型按需抓取正文。
+
+## Table of Contents
+
+### 博客
+
+- [Claude 智能体生态系统指南](/fastapi_best_architecture_docs/blog/4l7pf9p3/index.md): Claude 的“智能体”（agentic）功能越来越强大，随着 Skills（技能）的推出，用户开始关注其生态系统中各个组件的角色与协作方式
+- [FastAPI 如何使用自定义 header token 实现授权](/fastapi_best_architecture_docs/blog/bb865lbr/index.md): 在 FastAPI 官方高级安全教程中，为我们介绍了两种授权方式，分别是 OAuth2 scopes 和 HTTP Basic Auth，两种方式都可以实现 S…
+- [FastAPI 如何编写自定义中间件](/fastapi_best_architecture_docs/blog/bc69acsi/index.md): 在编写中间件之前，我们首先要对中间件有一些了解
+- [一分钟搞懂 ChatGPT、Work 和 Codex 的区别](/fastapi_best_architecture_docs/blog/c5a9tqlc/index.md): ChatGPT 已经能读文件、联网、接 MCP 调用工具，为什么还要分成 Chat、Work 和 Codex 三种模式？核心区别是「你想让 AI 参与多少工作」，真正把三者分开的则是背后的沙盒与执行闭环。
+- [ContextVar：异步编程中的上下文管理利器](/fastapi_best_architecture_docs/blog/cyy4b8ki/index.md): 在异步编程和并发场景中，如何优雅地管理上下文相关的状态变量？传统的全局变量容易导致状态污染，而线程本地存储（ threading.local）又不适合异步任务的…
+- [FastAPI 如何从物理删除迁移到逻辑删除](/fastapi_best_architecture_docs/blog/fkfs0m05/index.md): 在后台管理系统中，删除通常不是简单的 delete from table where id = ?。
+- [FastAPI 为什么使用 JWT 认证中间件](/fastapi_best_architecture_docs/blog/ibigfps6/index.md): 在构建现代 Web 应用时，安全认证是不可或缺的一环。今天，让我们一起来看看 fba 项目中的 JWT 认证中间件： backend/middleware/jw…
+- [Git：为提交信息添加表情符号](/fastapi_best_architecture_docs/blog/k3f62hi5/index.md): 在 git 提交信息中受支持的 emoji
+- [FastAPI 如何添加操作人信息](/fastapi_best_architecture_docs/blog/lib1a43h/index.md): 我们常见的后台管理系统中，经常会有一些比如创建人，更新人这类的信息，那这些信息是如何做的呢？下面我们就来讲一讲我们在 fba 中应该如何集成操作人信息
+- [Typing Cast：静态类型安全的“逃生舱”](/fastapi_best_architecture_docs/blog/ua3f4clw/index.md): 在 Python 3.5 引入类型提示以来，渐进式类型系统让我们的代码更易维护、更易协作。但类型检查器有时太“聪明”了，会因为动态数据或第三方库而迷失方向。
+- [FastAPI 如何自定义异常](/fastapi_best_architecture_docs/blog/vt1onthd/index.md): 我们为 fba 精心设计了全局异常拦截器，它可以自动拦截所有异常信息，并按照标准化的返回信息进行异常信息返回
+- [Pydantic 字段验证方法全解析](/fastapi_best_architecture_docs/blog/zmrwdlky/index.md): 这些是最常用的简单约束，直接在 Field 中传递
+- [Agent 和 Bot 到底有啥区别？听完你就懂了](/fastapi_best_architecture_docs/blog/zq2pirmy/index.md): Agent 像临时叫来的外包师傅，每次都要重新交代背景；Bot 像招进来的全职员工，带着使命、权限、记忆和技能长期驻场。本文把两者的执行模型、上下文生命周期和能力沉淀讲清楚，也说明 Bot 其实是一个商业包装概念。
+
+### 后端
+
+- [简介](/fastapi_best_architecture_docs/backend/summary/intro.md): 基于 FastAPI 构建的企业级后端架构解决方案
+- [为什么选择我们？](/fastapi_best_architecture_docs/backend/summary/why.md): 我们的目标是提供一套可直接落地的后端架构，让开发者快速进入业务开发，也能从中借鉴分层、配置、权限、插件和部署等工程实践。
+- [快速开始](/fastapi_best_architecture_docs/backend/summary/quick-start.md): 此项目支持创建模板仓库，你可以直接创建一个非 fork 的个人仓库。如图所示，进入此项目 GitHub 首页，使用 use this template 按钮创建
+- [精简版](/fastapi_best_architecture_docs/backend/summary/slim.md): FastAPI 最佳架构精简版基于 Copier 模板构建，通过功能开关按需裁剪模块，保留核心分层和最小可运行代码，降低二次改造成本
+- [架构](/fastapi_best_architecture_docs/architecture.md): 常见结构示例如下： 由于前端项目体积较大，我们目前采用前后端分离设计（分仓库存储），如果你想将其更新为不分离设计，可以自由选择通用项目/后端为主的项目结构
+- [vscode](/fastapi_best_architecture_docs/backend/ide/vscode.md): Visual Studio Code 官网 如果你想在 vscode 中对 fba 进行调试，请创建 .vscode/launch.json 文件并添加以下配置
+- [模型](/fastapi_best_architecture_docs/backend/reference/model.md): 通用模型位于 backend/common/model.py 文件中
+- [schema](/fastapi_best_architecture_docs/backend/reference/schema.md): 在 fba 中，我们为 Schema 进行了大量量身定制，详情请查看：backend\common\schema.py
+- [路由](/fastapi_best_architecture_docs/backend/reference/router.md): fba 中的路由遵循 Restful API 规范
+- [Service](/fastapi_best_architecture_docs/backend/reference/service.md): Service 层是 fba 三层架构的中间层：向上承接 API 层的调用，向下编排 CRUD 层的数据库操作，负责业务逻辑、数据处理与异常处理
+- [CRUD](/fastapi_best_architecture_docs/backend/reference/CRUD.md): 我们在 fba 中使用 sqlalchemy-crud-plus 作为数据库操作基类， 它是一款由我们自主构建的基于 SQLAlchemy 2.0 的高级异步…
+- [分页](/fastapi_best_architecture_docs/backend/reference/pagination.md): fba 基于 fastapi-pagination 封装了统一分页能力，核心实现位于 backend/common/pagination.py
+- [接口响应](/fastapi_best_architecture_docs/backend/reference/response.md): 我们为 fba 开发了十分灵活且健全的接口响应系统，它同时适用于任何 FastAPI 应用
+- [数据库配置](/fastapi_best_architecture_docs/backend/reference/db.md): 在 v2.0.0 之前，fba 同时支持 PostgreSQL 和 MySQL，并通过 DATABASE_TYPE 切换数据库；该配置项与 sql/mysql…
+- [主键](/fastapi_best_architecture_docs/backend/reference/pk.md): 我们在 fba 中为数据库主键添加了两种选择，分别为传统模式（自增 ID）和雪花算法（雪花 ID），==我们在全局范围内使用 自增 ID 作为主键的默认声明方式…
+- [事务](/fastapi_best_architecture_docs/backend/reference/transaction.md): 默认情况下，如果将数据库引擎参数 echo 设置为 True，你将会看到事务总是被开启，即便那是一个查询语句。
+- [缓存](/fastapi_best_architecture_docs/backend/reference/cache.md): fba 使用 fastapi-redis-sdk（导入名为 redis_fastapi）提供缓存能力，并复用项目自己的 Redis 连接池
+- [时区](/fastapi_best_architecture_docs/backend/reference/timezone.md): 我们为全局精心设计了统一时区，现在，这是一件非常轻松的工作，只需修改 backend/core/conf.py 中的时区配置即可改变全局时区
+- [国际化](/fastapi_best_architecture_docs/backend/reference/i18n.md): 在现代化 web 开发中，国际化通常是前端需要做的事情，但是，在一些国际场景中，后端国际化也是必不可缺的一部分，它能为特定语言的用户反馈他们的母语提示，极大的方…
+- [节流](/fastapi_best_architecture_docs/backend/reference/limit.md): 在现代 Web 开发中，API 限流（Rate Limiting）是保护后端服务、防止资源滥用、保证服务稳定性的重要机制，我们有一个关于路由器的历史讨论，如果你…
+- [JWT](/fastapi_best_architecture_docs/backend/reference/jwt.md): 我们编写了 JWT 授权中间件，使其可以在每次请求发起时，能够实现自动授权，并且还使用 Redis 和 PyJWT 库对用户信息进行缓存和解析，使其性能影响尽可…
+- [RBAC](/fastapi_best_architecture_docs/backend/reference/RBAC.md): 我们通过自定义依赖组件，实现了 RBAC 的轻松集成，它可以通过 FastAPI Depends 轻松集成
+- [跨域](/fastapi_best_architecture_docs/backend/reference/CORS.md): 当进行前后端项目联调或服务器部署时，你通常会遇到跨域问题，不过没关系，你只需进入 backend/core/conf.py 文件，修改 CORS_ALLOWED…
+- [OAuth 2.0](/fastapi_best_architecture_docs/backend/reference/oauth2.md): 我们在 fba 中使用 fastapi-oauth20 集成 OAuth 2.0，您可以在 backend/plugin/oauth2 目录中查看我们的官方实现…
+- [SSO](/fastapi_best_architecture_docs/backend/reference/sso.md): SSO（单点登录，Single Sign-On）是一种身份验证机制，允许用户只需登录一次即可访问多个相关系统或应用，无需重复输入凭据
+- [数据权限](/fastapi_best_architecture_docs/backend/reference/data-permission.md): 数据权限是为了给数据添加权限而建立的，我们最常见的实现方案是仅本人数据，本部门数据..
+- [多租户](/fastapi_best_architecture_docs/backend/reference/tenant.md): 完整租户能力可关注 tenant 插件，插件能力和接入方式以插件 README 为准。常见租户插件通常会提供：
+- [celery](/fastapi_best_architecture_docs/backend/reference/celery.md): Celery 是 Python 生态中成熟的分布式任务队列。它的概念较多，初次接触时不容易快速理解，因此本页会结合 fba 的集成方式说明它的核心组件和使用场景
+- [Socket.IO](/fastapi_best_architecture_docs/backend/reference/socketio.md): FastAPI 已经可以直接使用 WebSocket。fba 仍然集成 Socket.IO，是因为它在事件模型、自动重连、房间、广播和客户端生态方面提供了更完整…
+- [配置](/fastapi_best_architecture_docs/backend/reference/conf.md): fba 配置文件位于 backend/core/conf.py ，所有应用和插件的配置都应统一放置在此文件内，包含 标签的配置默认为环境变量配置
+- [CLI](/fastapi_best_architecture_docs/backend/reference/cli.md): fba 内置了便利的 CLI 支持，安装依赖后，尝试在终端输入 fba -h 或 fba --help 以查看更多信息
+- [CLI](/fastapi_best_architecture_docs/cli.md): 此 CLI 工具的实现与后端内置存在些许不同，目标用于完整的前后端工程
+- [Docker 部署](/fastapi_best_architecture_docs/backend/deploy/Docker.md): 本地部署是为了能够快捷的提供本地 API 服务
+- [传统部署](/fastapi_best_architecture_docs/backend/deploy/legacy.md): 传统部署方式：在没有容器环境时，使用 Nginx 与 Supervisor 手动部署 fba 服务。
+
+### 插件
+
+- [前言](/fastapi_best_architecture_docs/plugin/before.md): 提供一个共创平台，告别高耦合集成，让功能变得像乐高一样随意拼装
+- [插件开发](/fastapi_best_architecture_docs/plugin/dev.md): 如果应用级插件或扩展级插件符合插件开发的要求，则插件中的路由会自动注入到 FastAPI 应用中。
+- [插件分享](/fastapi_best_architecture_docs/plugin/share.md): 想要将插件与他人分享，您必须为此创建一个公开的 GitHub 仓库
+- [插件安装](/fastapi_best_architecture_docs/plugin/install.md): 插件安装：使用 fba CLI 或手动方式安装插件，并完成插件 SQL 与配置初始化。
+
+### 前端
+
+- [介绍](/fastapi_best_architecture_docs/frontend/summary/intro.md): 基于 Vben Admin（Ant Design Vue Next）构建的 fastapi-best-architecture 前端实施，前端工程为 monor…
+- [快速开始](/fastapi_best_architecture_docs/frontend/summary/quick-start.md): 前端工程基于 Vben Admin monorepo，pnpm dev 会通过 turbo-run 在终端中选择需要启动的应用
+- [Docker 部署](/fastapi_best_architecture_docs/frontend/deploy/docker.md): 前端 Docker 部署：使用 Docker Compose 打包并部署 Vben Admin 前端工程。
+- [传统部署](/fastapi_best_architecture_docs/frontend/deploy/legacy.md): 前端传统部署：使用 Nginx 托管打包后的前端静态资源。
+
+### AI 赋能
+
+- [Skills](/fastapi_best_architecture_docs/ai/skills.md): Skills 介绍 fba 技能覆盖编码风格、Service / CRUD 开发流程、分页、缓存、Celery、i18n、插件开发与分享指导，使用前先安装
+- [MCP](/fastapi_best_architecture_docs/ai/mcp.md): MCP 介绍 官网：ace
+- [Prompt](/fastapi_best_architecture_docs/ai/prompt.md): 提示词不以多取胜，而是可用性，无效的提示词反而会给 LLM 带来负担
+- [LLMs.txt](/fastapi_best_architecture_docs/ai/llms.md): 本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 fba
+
+### Others
+
+- [fba | FastAPI Best Architecture](/fastapi_best_architecture_docs/index.md)
+- [社区开源](/fastapi_best_architecture_docs/community-open-source.md): 作者正在翘首以盼的等着投喂🥹，这里是你的 Show Time 时刻！
+- [Arco Design Pro 实验性实施](/fastapi_best_architecture_docs/frontend/summary/arco.md): 我们已于 2025 年 3 月 29 日对 Arco 仓库进行封存，此后它将不再接收任何更新。
+- [交流群](/fastapi_best_architecture_docs/group.md): 通过 fba 作者主页与他互动 Discord 社区是我们的开发技术交流平台，这是一个充满活力的开源社区群组，欢迎来自全球的开发者、爱好者和用户。
+- [加入团队](/fastapi_best_architecture_docs/join.md): FastAPI Practices 及其生态系统的成长离不开开源社区的支持，如果您喜欢我们的产品并愿意参与其中，我们将不胜荣幸。
+- [插件市场](/fastapi_best_architecture_docs/marketplace.md): fba 插件市场：收录由社区与官方维护的插件，按类型与标签检索，一键复制安装命令。
+- [开源免费 · 支持 fba](/fastapi_best_architecture_docs/pricing.md): fba 采用 MIT 开源协议，全部功能免费；赞助为自愿支持，用于持续维护并解锁社区身份。
+- [隐私政策](/fastapi_best_architecture_docs/privacy-policy.md): 本《隐私政策》由 wu-clan / FastAPI Practices（以下简称“我们”）就 fba（FastAPI Best Architecture）官方…
+- [常见问题](/fastapi_best_architecture_docs/questions.md): 刷星？完全不存在，无论是何项目，我们坚决抵制这种无耻行为
+- [成为 fba 的赞助者](/fastapi_best_architecture_docs/sponsors.md): 赞助 fba：荣誉赞助与品牌展位两类方式，展位覆盖文档站、GitHub README 与 CLI 启动页。
+- [技术栈](/fastapi_best_architecture_docs/stack.md): fba 采用当前主流技术框架，我们追求新事物，拥抱新事物，并且积极更新与跟进
+- [FastAPI Practices](/fastapi_best_architecture_docs/team.md): FastAPI Practices 及其生态系统发展的背后是一个由开源社区人员组成的团队，我们对团队中的任何成员以及所有的关注者都致以崇高的敬意； 我们欢迎每一位开源伙伴的加入
+- [用户登记](/fastapi_best_architecture_docs/users.md): fba 用户登记：登记你或所在组织正在使用 fba 的项目，欢迎来登记。

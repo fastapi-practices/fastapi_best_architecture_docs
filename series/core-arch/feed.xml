@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>三层架构实战链路</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/core-arch/</link>
+    <description>沿着模型 → Schema → 路由 → Service → CRUD → 分页 → 接口响应，完整走一遍 fba 的三层架构开发流程</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 25 Nov 2026 15:41:38 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/core-arch/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>模型</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/model.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/model.html</guid>
+      <pubDate>Mon, 23 Dec 2024 11:01:37 +0000</pubDate>
+      <description>通用模型位于 backend/common/model.py 文件中</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>schema</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/schema.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/schema.html</guid>
+      <pubDate>Fri, 21 Mar 2025 06:23:48 +0000</pubDate>
+      <description>在 fba 中，我们为 Schema 进行了大量量身定制，详情请查看：backend\common\schema.py</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>路由</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/router.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/router.html</guid>
+      <pubDate>Mon, 23 Dec 2024 11:01:37 +0000</pubDate>
+      <description>fba 中的路由遵循 Restful API 规范</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Service</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/service.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/service.html</guid>
+      <pubDate>Wed, 11 Nov 2026 02:48:34 +0000</pubDate>
+      <description>Service 层是 fba 三层架构的中间层：向上承接 API 层的调用，向下编排 CRUD 层的数据库操作，负责业务逻辑、数据处理与异常处理</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>CRUD</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CRUD.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CRUD.html</guid>
+      <pubDate>Mon, 23 Dec 2024 11:01:37 +0000</pubDate>
+      <description>我们在 fba 中使用 sqlalchemy-crud-plus 作为数据库操作基类， 它是一款由我们自主构建的基于 SQLAlchemy 2.0 的高级异步…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>分页</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pagination.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pagination.html</guid>
+      <pubDate>Wed, 18 Dec 2024 15:27:56 +0000</pubDate>
+      <description>fba 基于 fastapi-pagination 封装了统一分页能力，核心实现位于 backend/common/pagination.py</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>接口响应</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/response.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/response.html</guid>
+      <pubDate>Wed, 18 Dec 2024 15:27:56 +0000</pubDate>
+      <description>我们为 fba 开发了十分灵活且健全的接口响应系统，它同时适用于任何 FastAPI 应用</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>

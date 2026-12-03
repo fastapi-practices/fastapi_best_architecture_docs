@@ -1,0 +1,42 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "插件开发三部曲",
+  "home_page_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/plugin-dev/",
+  "feed_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/plugin-dev/feed.json",
+  "description": "从插件前言、插件开发到插件分享，系统了解 fba 插件系统的完整工作流",
+  "language": "zh-CN",
+  "authors": [
+    {
+      "name": "wu-clan"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/before.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/before.html",
+      "title": "前言",
+      "summary": "提供一个共创平台，告别高耦合集成，让功能变得像乐高一样随意拼装",
+      "content_text": "提供一个共创平台，告别高耦合集成，让功能变得像乐高一样随意拼装",
+      "date_published": "2025-01-23T16:07:41+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/dev.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/dev.html",
+      "title": "插件开发",
+      "summary": "如果应用级插件或扩展级插件符合插件开发的要求，则插件中的路由会自动注入到 FastAPI 应用中。",
+      "content_text": "如果应用级插件或扩展级插件符合插件开发的要求，则插件中的路由会自动注入到 FastAPI 应用中。",
+      "date_published": "2025-01-23T16:07:41+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/share.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/plugin/share.html",
+      "title": "插件分享",
+      "summary": "想要将插件与他人分享，您必须为此创建一个公开的 GitHub 仓库",
+      "content_text": "想要将插件与他人分享，您必须为此创建一个公开的 GitHub 仓库",
+      "date_published": "2025-05-14T10:06:57+00:00",
+      "date_modified": "2026-11-29T07:46:38+00:00"
+    }
+  ]
+}
