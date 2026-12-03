@@ -23,6 +23,18 @@ Disable any automatic git save related actions (add, commit...).
 When writing too much file content at one time, always write in batches.
 ```
 
+## 单元测试
+
+```markdown
+Do not over-add unit tests, and do not over-split functions for redundant unit tests.
+```
+
+## SQL 或 ORM
+
+```markdown
+No SQL script or ORM in any language allows large SQL compositions and N+1 operations.
+```
+
 ## 插件任务
 
 ::: tip

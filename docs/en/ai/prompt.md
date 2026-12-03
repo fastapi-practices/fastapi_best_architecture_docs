@@ -23,6 +23,14 @@ Disable any automatic git save related actions (add, commit...).
 When writing too much file content at one time, always write in batches.
 ```
 
+## Unittest
+
+Do not over-add unit tests, and do not over-split functions for redundant unit tests.
+
+## SQL or ORM
+
+No SQL script or ORM in any language allows large SQL compositions and N+1 operations.
+
 ## Plugin Task
 
 ::: tip
