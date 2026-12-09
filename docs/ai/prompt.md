@@ -26,13 +26,19 @@ When writing too much file content at one time, always write in batches.
 ## 单元测试
 
 ```markdown
+## Unittest
+
 Do not over-add unit tests, and do not over-split functions for redundant unit tests.
 ```
 
 ## SQL 或 ORM
 
 ```markdown
+## SQL or ORM
+
 No SQL script or ORM in any language allows large SQL compositions and N+1 operations.
+
+Operations such as full table loading are prohibited; any operation must have conditions attached.
 ```
 
 ## 插件任务
