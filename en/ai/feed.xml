@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>AI</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/</link>
+    <description>Enterprise-grade backend architecture solution built with FastAPI</description>
+    <language>en-US</language>
+    <lastBuildDate>Wed, 09 Dec 2026 03:33:33 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LLMs.txt</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>MCP</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Introduction to MCP Website — ace</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Skills</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Prompt</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html</guid>
+      <pubDate>Thu, 29 Jan 2026 13:16:11 +0000</pubDate>
+      <description>Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>

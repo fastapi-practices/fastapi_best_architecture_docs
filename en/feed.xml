@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>FastAPI Best Architecture</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/</link>
+    <description>Enterprise-grade backend architecture solution built with FastAPI</description>
+    <language>en-US</language>
+    <lastBuildDate>Wed, 09 Dec 2026 03:33:33 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Service</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html</guid>
+      <pubDate>Wed, 11 Nov 2026 02:48:34 +0000</pubDate>
+      <description>The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Agent vs Bot: What Is the Difference?</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/</guid>
+      <pubDate>Sun, 08 Nov 2026 21:30:00 +0000</pubDate>
+      <description>An Agent is a freelance contractor you brief from scratch every time; a Bot is a full-time employee who arrives with a mission, permissions, memory and skills. This post explains the execution model, context lifetime and capability accumula…</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>ChatGPT, Work and Codex in One Minute</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/</guid>
+      <pubDate>Sun, 18 Oct 2026 20:45:00 +0000</pubDate>
+      <description>ChatGPT can already read files, browse the web and call tools through MCP — so why split it into Chat, Work and Codex? The core difference is how much work you want AI to take on, and what really separates the three is the sandbox and the e…</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>LLMs.txt</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>MCP</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Introduction to MCP Website — ace</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Skills</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Docker Deployment</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/Docker.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/Docker.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Local deployment is meant to quickly provide a local API service.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Traditional Deployment</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/legacy.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/legacy.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Traditional deployment — run fba with Nginx and Supervisor when containers are not available.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>vscode</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/ide/vscode.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/ide/vscode.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Visual Studio Code website If you want to debug fba in VS Code, create a .vscode/launch.json file and add the following configuration</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Cache</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cache.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cache.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>fba uses fastapi-redis-sdk (imported as redis_fastapi) for caching, and reuses the project&apos;s own Redis connection pool</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>celery</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/celery.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/celery.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Celery is a mature distributed task queue in the Python ecosystem. It has many concepts and can be hard to grasp at first, so this page explains its c…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>CLI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cli.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cli.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>fba includes a convenient CLI. After installing dependencies, try fba -h or fba --help in the terminal for more information.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Configuration</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/conf.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/conf.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>fba configuration lives in backend/core/conf.py. All application and plugin settings should be placed in this file</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>CORS</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CORS.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CORS.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>When integrating frontend and backend projects or deploying to a server, you will often hit cross-origin issues</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>CRUD</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Data Permission</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/data-permission.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/data-permission.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Data permission is designed to attach permissions to data. Common implementations include &quot;own data only&quot;, &quot;department data only&quot;, and so on</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Internationalization</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/i18n.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/i18n.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>In modern web development, internationalization is usually a frontend concern</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>JWT</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/jwt.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/jwt.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>We wrote a JWT authorization middleware so every request can be authorized automatically</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Model</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>OAuth 2.0</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/oauth2.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/oauth2.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>In fba we integrate OAuth 2.0 with fastapi-oauth20. You can find our official implementation example under backend/plugin/oauth2.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Primary Key</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pk.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pk.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>fba provides two options for database primary keys — traditional mode (auto-increment ID) and the Snowflake algorithm (Snowflake ID)</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>RBAC</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/RBAC.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/RBAC.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>We implemented easy RBAC integration through custom dependency components that work with FastAPI Depends.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>API Response</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Router</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>schema</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>In fba, Schema has been heavily customized. See — backend\common\schema.py</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Socket.IO</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/socketio.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/socketio.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>FastAPI already supports WebSocket directly. fba still integrates Socket.IO because it provides a more complete package around event models, automatic…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>SSO</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/sso.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/sso.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>SSO (Single Sign-On) is an authentication mechanism that lets users log in once and access multiple related systems or applications without re-enterin…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Multi-Tenancy</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/tenant.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/tenant.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>For full tenant capabilities, see the tenant plugin. Plugin features and integration steps follow the plugin README</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Timezone</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/timezone.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/timezone.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>We carefully designed a unified global timezone. Changing the global timezone is now simple — just update the timezone setting in backend/core/conf.py.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Transactions</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/transaction.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/transaction.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>By default, if you set the database engine parameter echo to True, you will see that transactions are always opened — even for query statements</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Overview</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/intro.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/intro.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Enterprise-grade backend architecture solution built with FastAPI</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Quick Start</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/quick-start.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/quick-start.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>This project supports GitHub template repositories. You can create a non-fork personal repository</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Why Choose Us?</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/why.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/why.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Our goal is a backend architecture you can ship directly — so developers can move into business work quickly, and also learn engineering practices aro…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Docker Deployment</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/docker.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/docker.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Frontend Docker deployment — build and serve the Vben Admin frontend with Docker Compose.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Traditional Deployment</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/legacy.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/legacy.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Frontend traditional deployment — host the bundled frontend assets with Nginx.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Arco Design Pro Experimental Implementation</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/arco.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/arco.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>On March 29, 2025, we archived the Arco repository. It will no longer receive any updates</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Introduction</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/intro.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/intro.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>A fastapi-best-architecture frontend implementation built on Vben Admin (Ant Design Vue Next)</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Quick Start</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/quick-start.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/quick-start.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>The frontend is based on the Vben Admin monorepo; pnpm dev uses turbo-run to let you pick the app to start in the terminal</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Preface</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Plugin Development</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Plugin Installation</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Sharing Plugins</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html</guid>
+      <pubDate>Sun, 26 Jul 2026 06:48:23 +0000</pubDate>
+      <description>To share a plugin with others, you must create a public GitHub repository for it.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Migrating FastAPI from Physical Delete to Logical Delete</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/</guid>
+      <pubDate>Sat, 30 May 2026 17:30:00 +0000</pubDate>
+      <description>In admin systems, delete is rarely a simple delete from table where id = ?.</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Prompt</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html</guid>
+      <pubDate>Thu, 29 Jan 2026 13:16:11 +0000</pubDate>
+      <description>Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Complete Guide to Pydantic Field Validation</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/</guid>
+      <pubDate>Sun, 18 Jan 2026 22:30:00 +0000</pubDate>
+      <description>These are the most common simple constraints, passed directly to Field.</description>
+      <category>Pydantic</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Claude Agentic Ecosystem Guide</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/</guid>
+      <pubDate>Wed, 14 Jan 2026 13:30:00 +0000</pubDate>
+      <description>Claude&apos;s agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Git: Add Emoji to Commit Messages</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/</guid>
+      <pubDate>Mon, 15 Dec 2025 18:18:00 +0000</pubDate>
+      <description>Emojis supported in git commit messages.</description>
+      <category>Git</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>ContextVar: Context Management for Async Programming</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/</guid>
+      <pubDate>Mon, 13 Oct 2025 18:30:00 +0000</pubDate>
+      <description>In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…</description>
+      <category>Python</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Typing Cast: An Escape Hatch for Static Type Safety</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/</guid>
+      <pubDate>Thu, 11 Sep 2025 12:30:00 +0000</pubDate>
+      <description>Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on</description>
+      <category>Python</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Why fba Uses JWT Auth Middleware in FastAPI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/</guid>
+      <pubDate>Sun, 15 Jun 2025 17:42:00 +0000</pubDate>
+      <description>Security authentication is essential when building modern web apps. Let&apos;s look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>

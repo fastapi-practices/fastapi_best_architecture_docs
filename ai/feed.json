@@ -1,0 +1,51 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "AI 赋能",
+  "home_page_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/",
+  "feed_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/feed.json",
+  "description": "基于 FastAPI 构建的企业级后端架构解决方案",
+  "language": "zh-CN",
+  "authors": [
+    {
+      "name": "wu-clan"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/llms.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/llms.html",
+      "title": "LLMs.txt",
+      "summary": "本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 fba",
+      "content_text": "本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 fba",
+      "date_published": "2026-02-11T13:31:16+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/prompt.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/prompt.html",
+      "title": "Prompt",
+      "summary": "提示词不以多取胜，而是可用性，无效的提示词反而会给 LLM 带来负担",
+      "content_text": "提示词不以多取胜，而是可用性，无效的提示词反而会给 LLM 带来负担",
+      "date_published": "2026-01-29T13:16:11+00:00",
+      "date_modified": "2026-12-09T03:33:33+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/mcp.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/mcp.html",
+      "title": "MCP",
+      "summary": "MCP 介绍 官网：ace",
+      "content_text": "MCP 介绍 官网：ace",
+      "date_published": "2026-01-28T09:26:33+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/skills.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/skills.html",
+      "title": "Skills",
+      "summary": "Skills 介绍 fba 技能覆盖编码风格、Service / CRUD 开发流程、分页、缓存、Celery、i18n、插件开发与分享指导，使用前先安装",
+      "content_text": "Skills 介绍 fba 技能覆盖编码风格、Service / CRUD 开发流程、分页、缓存、Celery、i18n、插件开发与分享指导，使用前先安装",
+      "date_published": "2026-01-28T09:26:33+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    }
+  ]
+}

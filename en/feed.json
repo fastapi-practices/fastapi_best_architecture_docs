@@ -1,0 +1,492 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "FastAPI Best Architecture",
+  "home_page_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/",
+  "feed_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/feed.json",
+  "description": "Enterprise-grade backend architecture solution built with FastAPI",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "wu-clan"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html",
+      "title": "Service",
+      "summary": "The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…",
+      "content_text": "The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…",
+      "date_published": "2026-11-11T02:48:34+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/",
+      "title": "Agent vs Bot: What Is the Difference?",
+      "summary": "An Agent is a freelance contractor you brief from scratch every time; a Bot is a full-time employee who arrives with a mission, permissions, memory and skills. This post explains the execution model, context lifetime and capability accumula…",
+      "content_text": "An Agent is a freelance contractor you brief from scratch every time; a Bot is a full-time employee who arrives with a mission, permissions, memory and skills. This post explains the execution model, context lifetime and capability accumula…",
+      "date_published": "2026-11-08T21:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/",
+      "title": "ChatGPT, Work and Codex in One Minute",
+      "summary": "ChatGPT can already read files, browse the web and call tools through MCP — so why split it into Chat, Work and Codex? The core difference is how much work you want AI to take on, and what really separates the three is the sandbox and the e…",
+      "content_text": "ChatGPT can already read files, browse the web and call tools through MCP — so why split it into Chat, Work and Codex? The core difference is how much work you want AI to take on, and what really separates the three is the sandbox and the e…",
+      "date_published": "2026-10-18T20:45:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/llms.html",
+      "title": "LLMs.txt",
+      "summary": "This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.",
+      "content_text": "This guide explains how to help AI tools such as Cursor, Windsurf, and Claude better understand fba.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/mcp.html",
+      "title": "MCP",
+      "summary": "Introduction to MCP Website — ace",
+      "content_text": "Introduction to MCP Website — ace",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/skills.html",
+      "title": "Skills",
+      "summary": "Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…",
+      "content_text": "Introduction to Skills The fba skill covers coding style, Service / CRUD development flow, pagination, cache, Celery, i18n, and plugin development and…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/Docker.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/Docker.html",
+      "title": "Docker Deployment",
+      "summary": "Local deployment is meant to quickly provide a local API service.",
+      "content_text": "Local deployment is meant to quickly provide a local API service.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/legacy.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/legacy.html",
+      "title": "Traditional Deployment",
+      "summary": "Traditional deployment — run fba with Nginx and Supervisor when containers are not available.",
+      "content_text": "Traditional deployment — run fba with Nginx and Supervisor when containers are not available.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/ide/vscode.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/ide/vscode.html",
+      "title": "vscode",
+      "summary": "Visual Studio Code website If you want to debug fba in VS Code, create a .vscode/launch.json file and add the following configuration",
+      "content_text": "Visual Studio Code website If you want to debug fba in VS Code, create a .vscode/launch.json file and add the following configuration",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cache.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cache.html",
+      "title": "Cache",
+      "summary": "fba uses fastapi-redis-sdk (imported as redis_fastapi) for caching, and reuses the project's own Redis connection pool",
+      "content_text": "fba uses fastapi-redis-sdk (imported as redis_fastapi) for caching, and reuses the project's own Redis connection pool",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/celery.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/celery.html",
+      "title": "celery",
+      "summary": "Celery is a mature distributed task queue in the Python ecosystem. It has many concepts and can be hard to grasp at first, so this page explains its c…",
+      "content_text": "Celery is a mature distributed task queue in the Python ecosystem. It has many concepts and can be hard to grasp at first, so this page explains its c…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cli.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cli.html",
+      "title": "CLI",
+      "summary": "fba includes a convenient CLI. After installing dependencies, try fba -h or fba --help in the terminal for more information.",
+      "content_text": "fba includes a convenient CLI. After installing dependencies, try fba -h or fba --help in the terminal for more information.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-29T07:46:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/conf.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/conf.html",
+      "title": "Configuration",
+      "summary": "fba configuration lives in backend/core/conf.py. All application and plugin settings should be placed in this file",
+      "content_text": "fba configuration lives in backend/core/conf.py. All application and plugin settings should be placed in this file",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CORS.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CORS.html",
+      "title": "CORS",
+      "summary": "When integrating frontend and backend projects or deploying to a server, you will often hit cross-origin issues",
+      "content_text": "When integrating frontend and backend projects or deploying to a server, you will often hit cross-origin issues",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html",
+      "title": "CRUD",
+      "summary": "In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…",
+      "content_text": "In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/data-permission.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/data-permission.html",
+      "title": "Data Permission",
+      "summary": "Data permission is designed to attach permissions to data. Common implementations include \"own data only\", \"department data only\", and so on",
+      "content_text": "Data permission is designed to attach permissions to data. Common implementations include \"own data only\", \"department data only\", and so on",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/i18n.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/i18n.html",
+      "title": "Internationalization",
+      "summary": "In modern web development, internationalization is usually a frontend concern",
+      "content_text": "In modern web development, internationalization is usually a frontend concern",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/jwt.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/jwt.html",
+      "title": "JWT",
+      "summary": "We wrote a JWT authorization middleware so every request can be authorized automatically",
+      "content_text": "We wrote a JWT authorization middleware so every request can be authorized automatically",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html",
+      "title": "Model",
+      "summary": "Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.",
+      "content_text": "Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/oauth2.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/oauth2.html",
+      "title": "OAuth 2.0",
+      "summary": "In fba we integrate OAuth 2.0 with fastapi-oauth20. You can find our official implementation example under backend/plugin/oauth2.",
+      "content_text": "In fba we integrate OAuth 2.0 with fastapi-oauth20. You can find our official implementation example under backend/plugin/oauth2.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pk.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pk.html",
+      "title": "Primary Key",
+      "summary": "fba provides two options for database primary keys — traditional mode (auto-increment ID) and the Snowflake algorithm (Snowflake ID)",
+      "content_text": "fba provides two options for database primary keys — traditional mode (auto-increment ID) and the Snowflake algorithm (Snowflake ID)",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/RBAC.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/RBAC.html",
+      "title": "RBAC",
+      "summary": "We implemented easy RBAC integration through custom dependency components that work with FastAPI Depends.",
+      "content_text": "We implemented easy RBAC integration through custom dependency components that work with FastAPI Depends.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html",
+      "title": "API Response",
+      "summary": "We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.",
+      "content_text": "We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html",
+      "title": "Router",
+      "summary": "Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4",
+      "content_text": "Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html",
+      "title": "schema",
+      "summary": "In fba, Schema has been heavily customized. See — backend\\common\\schema.py",
+      "content_text": "In fba, Schema has been heavily customized. See — backend\\common\\schema.py",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/socketio.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/socketio.html",
+      "title": "Socket.IO",
+      "summary": "FastAPI already supports WebSocket directly. fba still integrates Socket.IO because it provides a more complete package around event models, automatic…",
+      "content_text": "FastAPI already supports WebSocket directly. fba still integrates Socket.IO because it provides a more complete package around event models, automatic…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/sso.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/sso.html",
+      "title": "SSO",
+      "summary": "SSO (Single Sign-On) is an authentication mechanism that lets users log in once and access multiple related systems or applications without re-enterin…",
+      "content_text": "SSO (Single Sign-On) is an authentication mechanism that lets users log in once and access multiple related systems or applications without re-enterin…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/tenant.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/tenant.html",
+      "title": "Multi-Tenancy",
+      "summary": "For full tenant capabilities, see the tenant plugin. Plugin features and integration steps follow the plugin README",
+      "content_text": "For full tenant capabilities, see the tenant plugin. Plugin features and integration steps follow the plugin README",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/timezone.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/timezone.html",
+      "title": "Timezone",
+      "summary": "We carefully designed a unified global timezone. Changing the global timezone is now simple — just update the timezone setting in backend/core/conf.py.",
+      "content_text": "We carefully designed a unified global timezone. Changing the global timezone is now simple — just update the timezone setting in backend/core/conf.py.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/transaction.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/transaction.html",
+      "title": "Transactions",
+      "summary": "By default, if you set the database engine parameter echo to True, you will see that transactions are always opened — even for query statements",
+      "content_text": "By default, if you set the database engine parameter echo to True, you will see that transactions are always opened — even for query statements",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/intro.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/intro.html",
+      "title": "Overview",
+      "summary": "Enterprise-grade backend architecture solution built with FastAPI",
+      "content_text": "Enterprise-grade backend architecture solution built with FastAPI",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/quick-start.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/quick-start.html",
+      "title": "Quick Start",
+      "summary": "This project supports GitHub template repositories. You can create a non-fork personal repository",
+      "content_text": "This project supports GitHub template repositories. You can create a non-fork personal repository",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/why.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/why.html",
+      "title": "Why Choose Us?",
+      "summary": "Our goal is a backend architecture you can ship directly — so developers can move into business work quickly, and also learn engineering practices aro…",
+      "content_text": "Our goal is a backend architecture you can ship directly — so developers can move into business work quickly, and also learn engineering practices aro…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-29T07:46:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/docker.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/docker.html",
+      "title": "Docker Deployment",
+      "summary": "Frontend Docker deployment — build and serve the Vben Admin frontend with Docker Compose.",
+      "content_text": "Frontend Docker deployment — build and serve the Vben Admin frontend with Docker Compose.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/legacy.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/legacy.html",
+      "title": "Traditional Deployment",
+      "summary": "Frontend traditional deployment — host the bundled frontend assets with Nginx.",
+      "content_text": "Frontend traditional deployment — host the bundled frontend assets with Nginx.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/arco.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/arco.html",
+      "title": "Arco Design Pro Experimental Implementation",
+      "summary": "On March 29, 2025, we archived the Arco repository. It will no longer receive any updates",
+      "content_text": "On March 29, 2025, we archived the Arco repository. It will no longer receive any updates",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/intro.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/intro.html",
+      "title": "Introduction",
+      "summary": "A fastapi-best-architecture frontend implementation built on Vben Admin (Ant Design Vue Next)",
+      "content_text": "A fastapi-best-architecture frontend implementation built on Vben Admin (Ant Design Vue Next)",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/quick-start.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/quick-start.html",
+      "title": "Quick Start",
+      "summary": "The frontend is based on the Vben Admin monorepo; pnpm dev uses turbo-run to let you pick the app to start in the terminal",
+      "content_text": "The frontend is based on the Vben Admin monorepo; pnpm dev uses turbo-run to let you pick the app to start in the terminal",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/before.html",
+      "title": "Preface",
+      "summary": "Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.",
+      "content_text": "Provide a co-creation platform that moves away from tightly coupled integrations and lets features snap together like Lego bricks.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/dev.html",
+      "title": "Plugin Development",
+      "summary": "If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…",
+      "content_text": "If an application-level or extension-level plugin meets plugin development requirements, its routes are automatically injected into the FastAPI applic…",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/install.html",
+      "title": "Plugin Installation",
+      "summary": "Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.",
+      "content_text": "Plugin installation — install plugins with the fba CLI or manually, then run plugin SQL and configuration.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-29T07:46:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/plugin/share.html",
+      "title": "Sharing Plugins",
+      "summary": "To share a plugin with others, you must create a public GitHub repository for it.",
+      "content_text": "To share a plugin with others, you must create a public GitHub repository for it.",
+      "date_published": "2026-07-26T06:48:23+00:00",
+      "date_modified": "2026-11-29T07:46:38+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/",
+      "title": "Migrating FastAPI from Physical Delete to Logical Delete",
+      "summary": "In admin systems, delete is rarely a simple delete from table where id = ?.",
+      "content_text": "In admin systems, delete is rarely a simple delete from table where id = ?.",
+      "date_published": "2026-05-30T17:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/ai/prompt.html",
+      "title": "Prompt",
+      "summary": "Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.",
+      "content_text": "Prompts are not about quantity — they are about usefulness. Ineffective prompts only add burden to the LLM.",
+      "date_published": "2026-01-29T13:16:11+00:00",
+      "date_modified": "2026-12-09T03:33:33+00:00"
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/",
+      "title": "Complete Guide to Pydantic Field Validation",
+      "summary": "These are the most common simple constraints, passed directly to Field.",
+      "content_text": "These are the most common simple constraints, passed directly to Field.",
+      "date_published": "2026-01-18T22:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Pydantic"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/",
+      "title": "Claude Agentic Ecosystem Guide",
+      "summary": "Claude's agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…",
+      "content_text": "Claude's agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…",
+      "date_published": "2026-01-14T13:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/",
+      "title": "Git: Add Emoji to Commit Messages",
+      "summary": "Emojis supported in git commit messages.",
+      "content_text": "Emojis supported in git commit messages.",
+      "date_published": "2025-12-15T18:18:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Git"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/",
+      "title": "ContextVar: Context Management for Async Programming",
+      "summary": "In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…",
+      "content_text": "In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…",
+      "date_published": "2025-10-13T18:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/",
+      "title": "Typing Cast: An Escape Hatch for Static Type Safety",
+      "summary": "Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on",
+      "content_text": "Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on",
+      "date_published": "2025-09-11T12:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/",
+      "title": "Why fba Uses JWT Auth Middleware in FastAPI",
+      "summary": "Security authentication is essential when building modern web apps. Let's look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…",
+      "content_text": "Security authentication is essential when building modern web apps. Let's look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…",
+      "date_published": "2025-06-15T17:42:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    }
+  ]
+}

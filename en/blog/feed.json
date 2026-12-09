@@ -1,0 +1,171 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Blog",
+  "home_page_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/",
+  "feed_url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/feed.json",
+  "description": "Enterprise-grade backend architecture solution built with FastAPI",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "wu-clan"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/",
+      "title": "Agent vs Bot: What Is the Difference?",
+      "summary": "An Agent is a freelance contractor you brief from scratch every time; a Bot is a full-time employee who arrives with a mission, permissions, memory and skills. This post explains the execution model, context lifetime and capability accumula…",
+      "content_text": "An Agent is a freelance contractor you brief from scratch every time; a Bot is a full-time employee who arrives with a mission, permissions, memory and skills. This post explains the execution model, context lifetime and capability accumula…",
+      "date_published": "2026-11-08T21:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/",
+      "title": "ChatGPT, Work and Codex in One Minute",
+      "summary": "ChatGPT can already read files, browse the web and call tools through MCP — so why split it into Chat, Work and Codex? The core difference is how much work you want AI to take on, and what really separates the three is the sandbox and the e…",
+      "content_text": "ChatGPT can already read files, browse the web and call tools through MCP — so why split it into Chat, Work and Codex? The core difference is how much work you want AI to take on, and what really separates the three is the sandbox and the e…",
+      "date_published": "2026-10-18T20:45:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/",
+      "title": "Migrating FastAPI from Physical Delete to Logical Delete",
+      "summary": "In admin systems, delete is rarely a simple delete from table where id = ?.",
+      "content_text": "In admin systems, delete is rarely a simple delete from table where id = ?.",
+      "date_published": "2026-05-30T17:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/",
+      "title": "Complete Guide to Pydantic Field Validation",
+      "summary": "These are the most common simple constraints, passed directly to Field.",
+      "content_text": "These are the most common simple constraints, passed directly to Field.",
+      "date_published": "2026-01-18T22:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Pydantic"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/",
+      "title": "Claude Agentic Ecosystem Guide",
+      "summary": "Claude's agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…",
+      "content_text": "Claude's agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…",
+      "date_published": "2026-01-14T13:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/",
+      "title": "Git: Add Emoji to Commit Messages",
+      "summary": "Emojis supported in git commit messages.",
+      "content_text": "Emojis supported in git commit messages.",
+      "date_published": "2025-12-15T18:18:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Git"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/",
+      "title": "ContextVar: Context Management for Async Programming",
+      "summary": "In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…",
+      "content_text": "In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…",
+      "date_published": "2025-10-13T18:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/",
+      "title": "Typing Cast: An Escape Hatch for Static Type Safety",
+      "summary": "Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on",
+      "content_text": "Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on",
+      "date_published": "2025-09-11T12:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/",
+      "title": "Why fba Uses JWT Auth Middleware in FastAPI",
+      "summary": "Security authentication is essential when building modern web apps. Let's look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…",
+      "content_text": "Security authentication is essential when building modern web apps. Let's look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…",
+      "date_published": "2025-06-15T17:42:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bb865lbr/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bb865lbr/",
+      "title": "How to Authorize with a Custom Header Token in FastAPI",
+      "summary": "In FastAPI's advanced security tutorials, two authorization approaches are introduced — OAuth2 scopes and HTTP Basic Auth",
+      "content_text": "In FastAPI's advanced security tutorials, two authorization approaches are introduced — OAuth2 scopes and HTTP Basic Auth",
+      "date_published": "2025-03-09T18:00:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/vt1onthd/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/vt1onthd/",
+      "title": "How to Customize Exceptions in FastAPI",
+      "summary": "We carefully designed a global exception interceptor for fba. It automatically intercepts all exceptions and returns them in a standardized response f…",
+      "content_text": "We carefully designed a global exception interceptor for fba. It automatically intercepts all exceptions and returns them in a standardized response f…",
+      "date_published": "2025-01-26T16:43:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/lib1a43h/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/lib1a43h/",
+      "title": "How to Add Operator Info in FastAPI",
+      "summary": "In common admin systems you often see fields like created-by and updated-by. How are they implemented? Below is how we integrate operator info in fba.",
+      "content_text": "In common admin systems you often see fields like created-by and updated-by. How are they implemented? Below is how we integrate operator info in fba.",
+      "date_published": "2024-12-13T12:15:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    },
+    {
+      "id": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bc69acsi/",
+      "url": "https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bc69acsi/",
+      "title": "How to Write Custom Middleware in FastAPI",
+      "summary": "Before writing middleware, we need a basic understanding of it.",
+      "content_text": "Before writing middleware, we need a basic understanding of it.",
+      "date_published": "2024-10-31T18:30:00+00:00",
+      "date_modified": "2026-11-25T15:41:38+00:00",
+      "tags": [
+        "FastAPI"
+      ]
+    }
+  ]
+}
