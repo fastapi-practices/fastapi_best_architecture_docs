@@ -14,7 +14,7 @@ Template repositories are optional. They only provide a quick public-repository 
 ## Backend
 
 ::: warning Plugin repository naming rules
-`plugin name == repository name` → `ai == ai`
+`plugin name == repository name` → `s3 == s3`
 
 Plugins are always unique. Installing plugins with the same name is not allowed, so keep plugin names as distinctive as possible.
 :::
@@ -41,8 +41,8 @@ Plugins are always unique. Installing plugins with the same name is not allowed,
 ## Frontend
 
 ::: warning Plugin repository naming rules
-- `plugin name == repository-name_ui` → `ai == ai_ui`
-- `plugin name == repository-name-ui` → `ai-chat == ai-chat-ui`
+- `plugin name == repository-name_ui` → `api_key == api_key_ui`
+- `plugin name == repository-name-ui` → `s3 == s3-ui`
 
 To distinguish frontend plugins from backend ones, frontend plugin repository names must use a `_ui` or `-ui` suffix.
 

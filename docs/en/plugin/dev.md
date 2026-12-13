@@ -388,11 +388,11 @@ Plugins live under `apps/web-antdv-next/src/plugins`. The directory structure is
 [plugin]
 # Icon (path inside the plugin repo or icon URL), optional
 icon = 'assets/icon.svg'
-# Summary (short description). Prefer the matching backend service plus UI, e.g. AI UI
+# Summary (short description). Prefer the matching backend service plus UI, e.g. S3 UI
 summary = ''
 # Version, must be x.y.z format, e.g. 0.0.1
 version = '0.0.1'
-# Description. Prefer stating this is the frontend of the corresponding backend plugin, e.g. frontend for the fba AI plugin
+# Description. Prefer stating this is the frontend of the corresponding backend plugin, e.g. frontend for the fba S3 plugin
 description = ''
 # Author
 author = ''
