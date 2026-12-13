@@ -104,12 +104,7 @@
                 </div>
               </div>
               <div class="card-meta">
-                <div class="card-header">
-                  <span class="card-title">{{ plugin.plugin.summary }}</span>
-                  <span v-if="plugin.source === 'marked'" class="card-source-badge">
-                    {{ t('marketplace.collectMarked') }}
-                  </span>
-                </div>
+                <span class="card-title">{{ plugin.plugin.summary }}</span>
                 <p class="card-author">
                   <span class="card-author-name">{{ plugin.plugin.author }}</span>
                   <span class="card-author-sep"> / </span>
@@ -1203,14 +1198,8 @@ onBeforeUnmount(() => {
   justify-content: center;
 }
 
-.card-header {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
-  min-width: 0;
-}
-
 .card-title {
+  min-width: 0;
   font-size: 15px;
   font-weight: 600;
   color: var(--vp-c-text-1);
@@ -1218,17 +1207,6 @@ onBeforeUnmount(() => {
   overflow: hidden;
   text-overflow: ellipsis;
   line-height: 1.2;
-}
-
-.card-source-badge {
-  flex-shrink: 0;
-  padding: 1px 6px;
-  border-radius: 4px;
-  border: 1px solid var(--vp-c-divider);
-  background: var(--vp-c-bg-soft);
-  color: var(--vp-c-text-2);
-  font-size: 11px;
-  line-height: 16px;
 }
 
 .card-author {
