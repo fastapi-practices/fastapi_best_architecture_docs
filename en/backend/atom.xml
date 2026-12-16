@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/#feed</id>
+  <title>Backend</title>
+  <subtitle>Enterprise-grade backend architecture solution built with FastAPI</subtitle>
+  <updated>2026-11-29T07:46:38+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html</id>
+    <title>Service</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html" />
+    <published>2026-11-11T02:48:34+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/Docker.html</id>
+    <title>Docker Deployment</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/Docker.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Local deployment is meant to quickly provide a local API service.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/legacy.html</id>
+    <title>Traditional Deployment</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/deploy/legacy.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Traditional deployment — run fba with Nginx and Supervisor when containers are not available.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/ide/vscode.html</id>
+    <title>vscode</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/ide/vscode.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Visual Studio Code website If you want to debug fba in VS Code, create a .vscode/launch.json file and add the following configuration</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cache.html</id>
+    <title>Cache</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cache.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">fba uses fastapi-redis-sdk (imported as redis_fastapi) for caching, and reuses the project&apos;s own Redis connection pool</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/celery.html</id>
+    <title>celery</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/celery.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Celery is a mature distributed task queue in the Python ecosystem. It has many concepts and can be hard to grasp at first, so this page explains its c…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cli.html</id>
+    <title>CLI</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/cli.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-29T07:46:38+00:00</updated>
+    <summary type="text">fba includes a convenient CLI. After installing dependencies, try fba -h or fba --help in the terminal for more information.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/conf.html</id>
+    <title>Configuration</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/conf.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">fba configuration lives in backend/core/conf.py. All application and plugin settings should be placed in this file</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CORS.html</id>
+    <title>CORS</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CORS.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">When integrating frontend and backend projects or deploying to a server, you will often hit cross-origin issues</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html</id>
+    <title>CRUD</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/data-permission.html</id>
+    <title>Data Permission</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/data-permission.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Data permission is designed to attach permissions to data. Common implementations include &quot;own data only&quot;, &quot;department data only&quot;, and so on</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/i18n.html</id>
+    <title>Internationalization</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/i18n.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">In modern web development, internationalization is usually a frontend concern</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/jwt.html</id>
+    <title>JWT</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/jwt.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">We wrote a JWT authorization middleware so every request can be authorized automatically</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html</id>
+    <title>Model</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/oauth2.html</id>
+    <title>OAuth 2.0</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/oauth2.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">In fba we integrate OAuth 2.0 with fastapi-oauth20. You can find our official implementation example under backend/plugin/oauth2.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pk.html</id>
+    <title>Primary Key</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pk.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">fba provides two options for database primary keys — traditional mode (auto-increment ID) and the Snowflake algorithm (Snowflake ID)</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/RBAC.html</id>
+    <title>RBAC</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/RBAC.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">We implemented easy RBAC integration through custom dependency components that work with FastAPI Depends.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html</id>
+    <title>API Response</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html</id>
+    <title>Router</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html</id>
+    <title>schema</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">In fba, Schema has been heavily customized. See — backend\common\schema.py</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/socketio.html</id>
+    <title>Socket.IO</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/socketio.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">FastAPI already supports WebSocket directly. fba still integrates Socket.IO because it provides a more complete package around event models, automatic…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/sso.html</id>
+    <title>SSO</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/sso.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">SSO (Single Sign-On) is an authentication mechanism that lets users log in once and access multiple related systems or applications without re-enterin…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/tenant.html</id>
+    <title>Multi-Tenancy</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/tenant.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">For full tenant capabilities, see the tenant plugin. Plugin features and integration steps follow the plugin README</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/timezone.html</id>
+    <title>Timezone</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/timezone.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">We carefully designed a unified global timezone. Changing the global timezone is now simple — just update the timezone setting in backend/core/conf.py.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/transaction.html</id>
+    <title>Transactions</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/transaction.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">By default, if you set the database engine parameter echo to True, you will see that transactions are always opened — even for query statements</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/intro.html</id>
+    <title>Overview</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/intro.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Enterprise-grade backend architecture solution built with FastAPI</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/quick-start.html</id>
+    <title>Quick Start</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/quick-start.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">This project supports GitHub template repositories. You can create a non-fork personal repository</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/why.html</id>
+    <title>Why Choose Us?</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/why.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-29T07:46:38+00:00</updated>
+    <summary type="text">Our goal is a backend architecture you can ship directly — so developers can move into business work quickly, and also learn engineering practices aro…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/limit.html</id>
+    <title>Rate Limiting</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/limit.html" />
+    <published>2025-04-07T02:21:56+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">In modern web development, API rate limiting is an important mechanism for protecting backend services, preventing resource abuse, and ensuring servic…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/db.html</id>
+    <title>Database Configuration</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/db.html" />
+    <published>2024-12-18T15:27:56+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Before v2.0.0, fba supported both PostgreSQL and MySQL and switched between them through DATABASE_TYPE</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pagination.html</id>
+    <title>Pagination</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pagination.html" />
+    <published>2024-12-18T15:27:56+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">fba wraps unified pagination on top of fastapi-pagination. The core implementation lives in backend/common/pagination.py.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/slim.html</id>
+    <title>Slim Edition</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/summary/slim.html" />
+    <published>2024-09-16T15:46:28+00:00</published>
+    <updated>2026-11-29T07:46:38+00:00</updated>
+    <summary type="text">The FastAPI Best Architecture slim edition is built as a Copier template: it keeps the core layering and a minimal runnable codebase while feature switches trim unneeded modules.</summary>
+  </entry>
+</feed>

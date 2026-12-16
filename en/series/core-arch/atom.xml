@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/series/core-arch/#feed</id>
+  <title>Three-Layer Architecture Walkthrough</title>
+  <subtitle>A complete walk through the fba three-layer workflow: Model → Schema → Router → Service → CRUD → Pagination → Response</subtitle>
+  <updated>2026-11-25T15:41:38+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/series/core-arch/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/series/core-arch/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html</id>
+    <title>Model</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/model.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Common models live in backend/common/model.py. We do not provide automatic primary-key mode. Primary keys must be declared manually.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html</id>
+    <title>schema</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/schema.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">In fba, Schema has been heavily customized. See — backend\common\schema.py</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html</id>
+    <title>Router</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/router.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Routes in fba follow RESTful API conventions. We have a historical discussion about routers. If you are interested, see — —4</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html</id>
+    <title>Service</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/service.html" />
+    <published>2026-11-11T02:48:34+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">The Service layer is the middle of the fba three-layer architecture — it receives calls from the API layer, orchestrates the CRUD layer, and owns busin…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html</id>
+    <title>CRUD</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/CRUD.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">In fba we use sqlalchemy-crud-plus as the database operation base class. It is an advanced async CRUD SDK we built on SQLAlchemy 2.0 and works with an…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pagination.html</id>
+    <title>Pagination</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/pagination.html" />
+    <published>2024-12-18T15:27:56+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">fba wraps unified pagination on top of fastapi-pagination. The core implementation lives in backend/common/pagination.py.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html</id>
+    <title>API Response</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/backend/reference/response.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">We built a highly flexible and robust API response system for fba. It also works with any FastAPI application.</summary>
+  </entry>
+</feed>

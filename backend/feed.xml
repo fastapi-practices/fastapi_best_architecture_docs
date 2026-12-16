@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>后端</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/</link>
+    <description>基于 FastAPI 构建的企业级后端架构解决方案</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 29 Nov 2026 07:46:38 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Service</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/service.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/service.html</guid>
+      <pubDate>Wed, 11 Nov 2026 02:48:34 +0000</pubDate>
+      <description>Service 层是 fba 三层架构的中间层：向上承接 API 层的调用，向下编排 CRUD 层的数据库操作，负责业务逻辑、数据处理与异常处理</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>多租户</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/tenant.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/tenant.html</guid>
+      <pubDate>Sun, 15 Mar 2026 11:58:13 +0000</pubDate>
+      <description>完整租户能力可关注 tenant 插件，插件能力和接入方式以插件 README 为准。常见租户插件通常会提供：</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>缓存</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/cache.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/cache.html</guid>
+      <pubDate>Sat, 07 Feb 2026 08:07:54 +0000</pubDate>
+      <description>fba 使用 fastapi-redis-sdk（导入名为 redis_fastapi）提供缓存能力，并复用项目自己的 Redis 连接池</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>celery</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/celery.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/celery.html</guid>
+      <pubDate>Sun, 21 Sep 2025 15:54:42 +0000</pubDate>
+      <description>Celery 是 Python 生态中成熟的分布式任务队列。它的概念较多，初次接触时不容易快速理解，因此本页会结合 fba 的集成方式说明它的核心组件和使用场景</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>数据权限</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/data-permission.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/data-permission.html</guid>
+      <pubDate>Sun, 21 Sep 2025 15:54:42 +0000</pubDate>
+      <description>数据权限是为了给数据添加权限而建立的，我们最常见的实现方案是仅本人数据，本部门数据..</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Socket.IO</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/socketio.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/socketio.html</guid>
+      <pubDate>Sun, 21 Sep 2025 15:54:42 +0000</pubDate>
+      <description>FastAPI 已经可以直接使用 WebSocket。fba 仍然集成 Socket.IO，是因为它在事件模型、自动重连、房间、广播和客户端生态方面提供了更完整…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>时区</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/timezone.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/timezone.html</guid>
+      <pubDate>Wed, 27 Aug 2025 08:09:42 +0000</pubDate>
+      <description>我们为全局精心设计了统一时区，现在，这是一件非常轻松的工作，只需修改 backend/core/conf.py 中的时区配置即可改变全局时区</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>国际化</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/i18n.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/i18n.html</guid>
+      <pubDate>Thu, 14 Aug 2025 16:09:06 +0000</pubDate>
+      <description>在现代化 web 开发中，国际化通常是前端需要做的事情，但是，在一些国际场景中，后端国际化也是必不可缺的一部分，它能为特定语言的用户反馈他们的母语提示，极大的方…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>配置</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/conf.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/conf.html</guid>
+      <pubDate>Fri, 25 Jul 2025 11:10:08 +0000</pubDate>
+      <description>fba 配置文件位于 backend/core/conf.py ，所有应用和插件的配置都应统一放置在此文件内，包含 标签的配置默认为环境变量配置</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>CLI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/cli.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/cli.html</guid>
+      <pubDate>Sun, 29 Jun 2025 10:12:07 +0000</pubDate>
+      <description>fba 内置了便利的 CLI 支持，安装依赖后，尝试在终端输入 fba -h 或 fba --help 以查看更多信息</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>主键</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pk.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pk.html</guid>
+      <pubDate>Sun, 15 Jun 2025 17:40:02 +0000</pubDate>
+      <description>我们在 fba 中为数据库主键添加了两种选择，分别为传统模式（自增 ID）和雪花算法（雪花 ID），==我们在全局范围内使用 自增 ID 作为主键的默认声明方式…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>OAuth 2.0</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/oauth2.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/oauth2.html</guid>
+      <pubDate>Wed, 16 Apr 2025 05:14:39 +0000</pubDate>
+      <description>我们在 fba 中使用 fastapi-oauth20 集成 OAuth 2.0，您可以在 backend/plugin/oauth2 目录中查看我们的官方实现…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>SSO</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/sso.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/sso.html</guid>
+      <pubDate>Wed, 16 Apr 2025 05:14:39 +0000</pubDate>
+      <description>SSO（单点登录，Single Sign-On）是一种身份验证机制，允许用户只需登录一次即可访问多个相关系统或应用，无需重复输入凭据</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>节流</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/limit.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/limit.html</guid>
+      <pubDate>Mon, 07 Apr 2025 02:21:56 +0000</pubDate>
+      <description>在现代 Web 开发中，API 限流（Rate Limiting）是保护后端服务、防止资源滥用、保证服务稳定性的重要机制，我们有一个关于路由器的历史讨论，如果你…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>schema</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/schema.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/schema.html</guid>
+      <pubDate>Fri, 21 Mar 2025 06:23:48 +0000</pubDate>
+      <description>在 fba 中，我们为 Schema 进行了大量量身定制，详情请查看：backend\common\schema.py</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>vscode</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/ide/vscode.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/ide/vscode.html</guid>
+      <pubDate>Fri, 14 Mar 2025 08:51:31 +0000</pubDate>
+      <description>Visual Studio Code 官网 如果你想在 vscode 中对 fba 进行调试，请创建 .vscode/launch.json 文件并添加以下配置</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>CRUD</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CRUD.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CRUD.html</guid>
+      <pubDate>Mon, 23 Dec 2024 11:01:37 +0000</pubDate>
+      <description>我们在 fba 中使用 sqlalchemy-crud-plus 作为数据库操作基类， 它是一款由我们自主构建的基于 SQLAlchemy 2.0 的高级异步…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>模型</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/model.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/model.html</guid>
+      <pubDate>Mon, 23 Dec 2024 11:01:37 +0000</pubDate>
+      <description>通用模型位于 backend/common/model.py 文件中</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>路由</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/router.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/router.html</guid>
+      <pubDate>Mon, 23 Dec 2024 11:01:37 +0000</pubDate>
+      <description>fba 中的路由遵循 Restful API 规范</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>数据库配置</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/db.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/db.html</guid>
+      <pubDate>Wed, 18 Dec 2024 15:27:56 +0000</pubDate>
+      <description>在 v2.0.0 之前，fba 同时支持 PostgreSQL 和 MySQL，并通过 DATABASE_TYPE 切换数据库；该配置项与 sql/mysql…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>JWT</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/jwt.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/jwt.html</guid>
+      <pubDate>Wed, 18 Dec 2024 15:27:56 +0000</pubDate>
+      <description>我们编写了 JWT 授权中间件，使其可以在每次请求发起时，能够实现自动授权，并且还使用 Redis 和 PyJWT 库对用户信息进行缓存和解析，使其性能影响尽可…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>分页</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pagination.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pagination.html</guid>
+      <pubDate>Wed, 18 Dec 2024 15:27:56 +0000</pubDate>
+      <description>fba 基于 fastapi-pagination 封装了统一分页能力，核心实现位于 backend/common/pagination.py</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>接口响应</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/response.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/response.html</guid>
+      <pubDate>Wed, 18 Dec 2024 15:27:56 +0000</pubDate>
+      <description>我们为 fba 开发了十分灵活且健全的接口响应系统，它同时适用于任何 FastAPI 应用</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>RBAC</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/RBAC.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/RBAC.html</guid>
+      <pubDate>Sat, 26 Oct 2024 06:53:41 +0000</pubDate>
+      <description>我们通过自定义依赖组件，实现了 RBAC 的轻松集成，它可以通过 FastAPI Depends 轻松集成</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>跨域</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CORS.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CORS.html</guid>
+      <pubDate>Sun, 22 Sep 2024 08:51:49 +0000</pubDate>
+      <description>当进行前后端项目联调或服务器部署时，你通常会遇到跨域问题，不过没关系，你只需进入 backend/core/conf.py 文件，修改 CORS_ALLOWED…</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>事务</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/transaction.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/transaction.html</guid>
+      <pubDate>Sun, 22 Sep 2024 08:51:49 +0000</pubDate>
+      <description>默认情况下，如果将数据库引擎参数 echo 设置为 True，你将会看到事务总是被开启，即便那是一个查询语句。</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Docker 部署</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/deploy/Docker.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/deploy/Docker.html</guid>
+      <pubDate>Mon, 16 Sep 2024 15:46:28 +0000</pubDate>
+      <description>本地部署是为了能够快捷的提供本地 API 服务</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>传统部署</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/deploy/legacy.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/deploy/legacy.html</guid>
+      <pubDate>Mon, 16 Sep 2024 15:46:28 +0000</pubDate>
+      <description>传统部署方式：在没有容器环境时，使用 Nginx 与 Supervisor 手动部署 fba 服务。</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>简介</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/intro.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/intro.html</guid>
+      <pubDate>Mon, 16 Sep 2024 15:46:28 +0000</pubDate>
+      <description>基于 FastAPI 构建的企业级后端架构解决方案</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>快速开始</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/quick-start.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/quick-start.html</guid>
+      <pubDate>Mon, 16 Sep 2024 15:46:28 +0000</pubDate>
+      <description>此项目支持创建模板仓库，你可以直接创建一个非 fork 的个人仓库。如图所示，进入此项目 GitHub 首页，使用 use this template 按钮创建</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>精简版</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/slim.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/slim.html</guid>
+      <pubDate>Mon, 16 Sep 2024 15:46:28 +0000</pubDate>
+      <description>FastAPI 最佳架构精简版基于 Copier 模板构建，通过功能开关按需裁剪模块，保留核心分层和最小可运行代码，降低二次改造成本</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>为什么选择我们？</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/why.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/summary/why.html</guid>
+      <pubDate>Mon, 16 Sep 2024 15:46:28 +0000</pubDate>
+      <description>我们的目标是提供一套可直接落地的后端架构，让开发者快速进入业务开发，也能从中借鉴分层、配置、权限、插件和部署等工程实践。</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,62 @@
+---
+url: /fastapi_best_architecture_docs/en/backend/summary/why.md
+description: >-
+  Our goal is a backend architecture you can ship directly — so developers can
+  move into business work quickly, and also learn engineering practices aro…
+---
+> \[!TIP]
+> This repository is published as a template and can be used freely by individuals and companies.
+
+> \[!IMPORTANT]
+> We do not compare against other architectures. Every architecture has its own strengths and fits different scenarios.
+>
+> fba continuously pursues clear, conventional, maintainable code structure, while keeping onboarding and adaptation costs low.
+>
+> At the same time, ==fba is absolutely one of the cleanest, most conventional, and most visually pleasing open-source architecture projects=={.tip}
+
+## Goals
+
+Our goal is a backend architecture you can ship directly — so developers can move into business work quickly, and also learn engineering practices around layering, configuration, permissions, plugins, and deployment. We keep improving the architecture to make it more stable, clearer, and easier to extend.
+
+## Commitment
+
+This repository is published as a template and can be used freely by individuals and companies. You can choose different editions on the [Pricing page](../../pricing.md).
+
+## Architecture
+
+fba uses a clear [three-layer architecture](../summary/intro.md#three-layer-architecture), separating responsibilities of API, Service, CRUD/DAO, Schema, and Model to reduce coupling between business code.
+
+## Openness
+
+* MIT license + full architecture source code open
+* GitHub template repository for easy copying and independent naming
+* No forced `fba` naming — replace project name, package names, and business prefixes to match your team conventions
+
+## Flexibility
+
+The plugin system is the main expression of fba’s flexibility. Beyond that, API responses, error definitions, configuration management, and directory layering stay simple and direct so developers can extend for business needs.
+
+## Long-term Maintenance
+
+Since this project started, we have invested a large amount of time — and we are still going!
+
+![Alt](https://repobeats.axiom.co/api/embed/02a11c703a7caab24af2dd935ce4223fbae59178.svg "Repobeats analytics image")
+
+## Origin
+
+We once had a complete [issue](https://github.com/fastapi-practices/fastapi_sqlalchemy_mysql/issues/5) about how fba started, but that content was permanently deleted and could not be restored. We contacted GitHub Support and still could not recover the full record.
+
+In short, core team member [downdawn](https://github.com/downdawn) discovered fba’s predecessor [fastapi_sqlalchemy_mysql](slim.md#sqlalchemy) before fba existed, and opened an issue: “A few discussions and suggestions.” Discussion around that issue lasted several days and eventually led to creating fba.
+
+## Suite Artifacts
+
+While creating and iterating fba, we also extracted some independent packages. They stay loosely coupled with fba and can be used alone in other FastAPI or SQLAlchemy projects.
+
+::: center
+[more...](https://github.com/orgs/fastapi-practices/repositories?)
+:::
+
+## Slim Edition
+
+Although fba keeps coupling as low as possible, the full edition still ships many modules. If you only need a minimal
+architecture, use the slim edition. See [Slim Edition](./slim.md) for details.

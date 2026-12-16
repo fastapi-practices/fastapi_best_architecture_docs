@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>博客</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/</link>
+    <description>基于 FastAPI 构建的企业级后端架构解决方案</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 25 Nov 2026 15:41:38 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Agent 和 Bot 到底有啥区别？听完你就懂了</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/zq2pirmy/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/zq2pirmy/</guid>
+      <pubDate>Sun, 08 Nov 2026 21:30:00 +0000</pubDate>
+      <description>Agent 像临时叫来的外包师傅，每次都要重新交代背景；Bot 像招进来的全职员工，带着使命、权限、记忆和技能长期驻场。本文把两者的执行模型、上下文生命周期和能力沉淀讲清楚，也说明 Bot 其实是一个商业包装概念。</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>一分钟搞懂 ChatGPT、Work 和 Codex 的区别</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/c5a9tqlc/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/c5a9tqlc/</guid>
+      <pubDate>Sun, 18 Oct 2026 20:45:00 +0000</pubDate>
+      <description>ChatGPT 已经能读文件、联网、接 MCP 调用工具，为什么还要分成 Chat、Work 和 Codex 三种模式？核心区别是「你想让 AI 参与多少工作」，真正把三者分开的则是背后的沙盒与执行闭环。</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>FastAPI 如何从物理删除迁移到逻辑删除</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/fkfs0m05/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/fkfs0m05/</guid>
+      <pubDate>Sat, 30 May 2026 17:30:00 +0000</pubDate>
+      <description>在后台管理系统中，删除通常不是简单的 delete from table where id = ?。</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Pydantic 字段验证方法全解析</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/zmrwdlky/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/zmrwdlky/</guid>
+      <pubDate>Sun, 18 Jan 2026 22:30:00 +0000</pubDate>
+      <description>这些是最常用的简单约束，直接在 Field 中传递</description>
+      <category>Pydantic</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Claude 智能体生态系统指南</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/4l7pf9p3/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/4l7pf9p3/</guid>
+      <pubDate>Wed, 14 Jan 2026 13:30:00 +0000</pubDate>
+      <description>Claude 的“智能体”（agentic）功能越来越强大，随着 Skills（技能）的推出，用户开始关注其生态系统中各个组件的角色与协作方式</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Git：为提交信息添加表情符号</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/k3f62hi5/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/k3f62hi5/</guid>
+      <pubDate>Mon, 15 Dec 2025 18:18:00 +0000</pubDate>
+      <description>在 git 提交信息中受支持的 emoji</description>
+      <category>Git</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>ContextVar：异步编程中的上下文管理利器</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/cyy4b8ki/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/cyy4b8ki/</guid>
+      <pubDate>Mon, 13 Oct 2025 18:30:00 +0000</pubDate>
+      <description>在异步编程和并发场景中，如何优雅地管理上下文相关的状态变量？传统的全局变量容易导致状态污染，而线程本地存储（ threading.local）又不适合异步任务的…</description>
+      <category>Python</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Typing Cast：静态类型安全的“逃生舱”</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/ua3f4clw/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/ua3f4clw/</guid>
+      <pubDate>Thu, 11 Sep 2025 12:30:00 +0000</pubDate>
+      <description>在 Python 3.5 引入类型提示以来，渐进式类型系统让我们的代码更易维护、更易协作。但类型检查器有时太“聪明”了，会因为动态数据或第三方库而迷失方向。</description>
+      <category>Python</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>FastAPI 为什么使用 JWT 认证中间件</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/ibigfps6/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/ibigfps6/</guid>
+      <pubDate>Sun, 15 Jun 2025 17:42:00 +0000</pubDate>
+      <description>在构建现代 Web 应用时，安全认证是不可或缺的一环。今天，让我们一起来看看 fba 项目中的 JWT 认证中间件： backend/middleware/jw…</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>FastAPI 如何使用自定义 header token 实现授权</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/bb865lbr/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/bb865lbr/</guid>
+      <pubDate>Sun, 09 Mar 2025 18:00:00 +0000</pubDate>
+      <description>在 FastAPI 官方高级安全教程中，为我们介绍了两种授权方式，分别是 OAuth2 scopes 和 HTTP Basic Auth，两种方式都可以实现 S…</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>FastAPI 如何自定义异常</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/vt1onthd/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/vt1onthd/</guid>
+      <pubDate>Sun, 26 Jan 2025 16:43:00 +0000</pubDate>
+      <description>我们为 fba 精心设计了全局异常拦截器，它可以自动拦截所有异常信息，并按照标准化的返回信息进行异常信息返回</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>FastAPI 如何添加操作人信息</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/lib1a43h/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/lib1a43h/</guid>
+      <pubDate>Fri, 13 Dec 2024 12:15:00 +0000</pubDate>
+      <description>我们常见的后台管理系统中，经常会有一些比如创建人，更新人这类的信息，那这些信息是如何做的呢？下面我们就来讲一讲我们在 fba 中应该如何集成操作人信息</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>FastAPI 如何编写自定义中间件</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/bc69acsi/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/blog/bc69acsi/</guid>
+      <pubDate>Thu, 31 Oct 2024 18:30:00 +0000</pubDate>
+      <description>在编写中间件之前，我们首先要对中间件有一些了解</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>

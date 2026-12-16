@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/#feed</id>
+  <title>前端</title>
+  <subtitle>基于 FastAPI 构建的企业级后端架构解决方案</subtitle>
+  <updated>2026-11-25T15:41:38+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/deploy/docker.html</id>
+    <title>Docker 部署</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/deploy/docker.html" />
+    <published>2025-05-29T15:34:15+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">前端 Docker 部署：使用 Docker Compose 打包并部署 Vben Admin 前端工程。</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/deploy/legacy.html</id>
+    <title>传统部署</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/deploy/legacy.html" />
+    <published>2025-05-29T15:34:15+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">前端传统部署：使用 Nginx 托管打包后的前端静态资源。</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/summary/arco.html</id>
+    <title>Arco Design Pro 实验性实施</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/summary/arco.html" />
+    <published>2025-04-01T10:44:31+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">我们已于 2025 年 3 月 29 日对 Arco 仓库进行封存，此后它将不再接收任何更新。</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/summary/intro.html</id>
+    <title>介绍</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/summary/intro.html" />
+    <published>2025-03-29T05:26:25+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">基于 Vben Admin（Ant Design Vue Next）构建的 fastapi-best-architecture 前端实施，前端工程为 monor…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/summary/quick-start.html</id>
+    <title>快速开始</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/frontend/summary/quick-start.html" />
+    <published>2025-03-29T05:26:25+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">前端工程基于 Vben Admin monorepo，pnpm dev 会通过 turbo-run 在终端中选择需要启动的应用</summary>
+  </entry>
+</feed>

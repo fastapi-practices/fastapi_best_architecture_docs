@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/#feed</id>
+  <title>Frontend</title>
+  <subtitle>Enterprise-grade backend architecture solution built with FastAPI</subtitle>
+  <updated>2026-11-25T15:41:38+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/docker.html</id>
+    <title>Docker Deployment</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/docker.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Frontend Docker deployment — build and serve the Vben Admin frontend with Docker Compose.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/legacy.html</id>
+    <title>Traditional Deployment</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/deploy/legacy.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Frontend traditional deployment — host the bundled frontend assets with Nginx.</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/arco.html</id>
+    <title>Arco Design Pro Experimental Implementation</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/arco.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">On March 29, 2025, we archived the Arco repository. It will no longer receive any updates</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/intro.html</id>
+    <title>Introduction</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/intro.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">A fastapi-best-architecture frontend implementation built on Vben Admin (Ant Design Vue Next)</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/quick-start.html</id>
+    <title>Quick Start</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/frontend/summary/quick-start.html" />
+    <published>2026-07-26T06:48:23+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">The frontend is based on the Vben Admin monorepo; pnpm dev uses turbo-run to let you pick the app to start in the terminal</summary>
+  </entry>
+</feed>

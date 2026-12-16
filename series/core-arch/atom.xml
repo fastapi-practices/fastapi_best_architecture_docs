@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/core-arch/#feed</id>
+  <title>三层架构实战链路</title>
+  <subtitle>沿着模型 → Schema → 路由 → Service → CRUD → 分页 → 接口响应，完整走一遍 fba 的三层架构开发流程</subtitle>
+  <updated>2026-11-25T15:41:38+00:00</updated>
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/core-arch/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/series/core-arch/" />
+  <generator uri="https://theme-plume.vuejs.press">vuepress-theme-plume</generator>
+  <author>
+    <name>wu-clan</name>
+  </author>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/model.html</id>
+    <title>模型</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/model.html" />
+    <published>2024-12-23T11:01:37+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">通用模型位于 backend/common/model.py 文件中</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/schema.html</id>
+    <title>schema</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/schema.html" />
+    <published>2025-03-21T06:23:48+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">在 fba 中，我们为 Schema 进行了大量量身定制，详情请查看：backend\common\schema.py</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/router.html</id>
+    <title>路由</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/router.html" />
+    <published>2024-12-23T11:01:37+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">fba 中的路由遵循 Restful API 规范</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/service.html</id>
+    <title>Service</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/service.html" />
+    <published>2026-11-11T02:48:34+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">Service 层是 fba 三层架构的中间层：向上承接 API 层的调用，向下编排 CRUD 层的数据库操作，负责业务逻辑、数据处理与异常处理</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CRUD.html</id>
+    <title>CRUD</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/CRUD.html" />
+    <published>2024-12-23T11:01:37+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">我们在 fba 中使用 sqlalchemy-crud-plus 作为数据库操作基类， 它是一款由我们自主构建的基于 SQLAlchemy 2.0 的高级异步…</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pagination.html</id>
+    <title>分页</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/pagination.html" />
+    <published>2024-12-18T15:27:56+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">fba 基于 fastapi-pagination 封装了统一分页能力，核心实现位于 backend/common/pagination.py</summary>
+  </entry>
+  <entry>
+    <id>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/response.html</id>
+    <title>接口响应</title>
+    <link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/backend/reference/response.html" />
+    <published>2024-12-18T15:27:56+00:00</published>
+    <updated>2026-11-25T15:41:38+00:00</updated>
+    <summary type="text">我们为 fba 开发了十分灵活且健全的接口响应系统，它同时适用于任何 FastAPI 应用</summary>
+  </entry>
+</feed>

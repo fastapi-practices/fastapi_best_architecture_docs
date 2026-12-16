@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Blog</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/</link>
+    <description>Enterprise-grade backend architecture solution built with FastAPI</description>
+    <language>en-US</language>
+    <lastBuildDate>Wed, 25 Nov 2026 15:41:38 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Agent vs Bot: What Is the Difference?</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zq2pirmy/</guid>
+      <pubDate>Sun, 08 Nov 2026 21:30:00 +0000</pubDate>
+      <description>An Agent is a freelance contractor you brief from scratch every time; a Bot is a full-time employee who arrives with a mission, permissions, memory and skills. This post explains the execution model, context lifetime and capability accumula…</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>ChatGPT, Work and Codex in One Minute</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/c5a9tqlc/</guid>
+      <pubDate>Sun, 18 Oct 2026 20:45:00 +0000</pubDate>
+      <description>ChatGPT can already read files, browse the web and call tools through MCP — so why split it into Chat, Work and Codex? The core difference is how much work you want AI to take on, and what really separates the three is the sandbox and the e…</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Migrating FastAPI from Physical Delete to Logical Delete</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/fkfs0m05/</guid>
+      <pubDate>Sat, 30 May 2026 17:30:00 +0000</pubDate>
+      <description>In admin systems, delete is rarely a simple delete from table where id = ?.</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Complete Guide to Pydantic Field Validation</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/zmrwdlky/</guid>
+      <pubDate>Sun, 18 Jan 2026 22:30:00 +0000</pubDate>
+      <description>These are the most common simple constraints, passed directly to Field.</description>
+      <category>Pydantic</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Claude Agentic Ecosystem Guide</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/4l7pf9p3/</guid>
+      <pubDate>Wed, 14 Jan 2026 13:30:00 +0000</pubDate>
+      <description>Claude&apos;s agentic capabilities keep growing. With the launch of Skills, users are paying more attention to how each component in the ecosystem roles an…</description>
+      <category>AI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Git: Add Emoji to Commit Messages</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/k3f62hi5/</guid>
+      <pubDate>Mon, 15 Dec 2025 18:18:00 +0000</pubDate>
+      <description>Emojis supported in git commit messages.</description>
+      <category>Git</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>ContextVar: Context Management for Async Programming</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/cyy4b8ki/</guid>
+      <pubDate>Mon, 13 Oct 2025 18:30:00 +0000</pubDate>
+      <description>In async programming and concurrency, how do you manage context-related state cleanly? Traditional globals easily pollute state, and thread-local stor…</description>
+      <category>Python</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Typing Cast: An Escape Hatch for Static Type Safety</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ua3f4clw/</guid>
+      <pubDate>Thu, 11 Sep 2025 12:30:00 +0000</pubDate>
+      <description>Since type hints arrived in Python 3.5, gradual typing has made code easier to maintain and collaborate on</description>
+      <category>Python</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Why fba Uses JWT Auth Middleware in FastAPI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/ibigfps6/</guid>
+      <pubDate>Sun, 15 Jun 2025 17:42:00 +0000</pubDate>
+      <description>Security authentication is essential when building modern web apps. Let&apos;s look at the JWT auth middleware in fba — backend/middleware/jwt_auth_middlewa…</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>How to Authorize with a Custom Header Token in FastAPI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bb865lbr/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bb865lbr/</guid>
+      <pubDate>Sun, 09 Mar 2025 18:00:00 +0000</pubDate>
+      <description>In FastAPI&apos;s advanced security tutorials, two authorization approaches are introduced — OAuth2 scopes and HTTP Basic Auth</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>How to Customize Exceptions in FastAPI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/vt1onthd/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/vt1onthd/</guid>
+      <pubDate>Sun, 26 Jan 2025 16:43:00 +0000</pubDate>
+      <description>We carefully designed a global exception interceptor for fba. It automatically intercepts all exceptions and returns them in a standardized response f…</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>How to Add Operator Info in FastAPI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/lib1a43h/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/lib1a43h/</guid>
+      <pubDate>Fri, 13 Dec 2024 12:15:00 +0000</pubDate>
+      <description>In common admin systems you often see fields like created-by and updated-by. How are they implemented? Below is how we integrate operator info in fba.</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>How to Write Custom Middleware in FastAPI</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bc69acsi/</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/en/blog/bc69acsi/</guid>
+      <pubDate>Thu, 31 Oct 2024 18:30:00 +0000</pubDate>
+      <description>Before writing middleware, we need a basic understanding of it.</description>
+      <category>FastAPI</category>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>

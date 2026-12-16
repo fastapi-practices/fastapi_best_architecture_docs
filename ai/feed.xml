@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>AI 赋能</title>
+    <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/</link>
+    <description>基于 FastAPI 构建的企业级后端架构解决方案</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 03:33:33 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LLMs.txt</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/llms.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/llms.html</guid>
+      <pubDate>Wed, 11 Feb 2026 13:31:16 +0000</pubDate>
+      <description>本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 fba</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Prompt</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/prompt.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/prompt.html</guid>
+      <pubDate>Thu, 29 Jan 2026 13:16:11 +0000</pubDate>
+      <description>提示词不以多取胜，而是可用性，无效的提示词反而会给 LLM 带来负担</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>MCP</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/mcp.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/mcp.html</guid>
+      <pubDate>Wed, 28 Jan 2026 09:26:33 +0000</pubDate>
+      <description>MCP 介绍 官网：ace</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+    <item>
+      <title>Skills</title>
+      <link>https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/skills.html</link>
+      <guid isPermaLink="true">https://docs.fba.wu-clan.cc/fastapi_best_architecture_docs/ai/skills.html</guid>
+      <pubDate>Wed, 28 Jan 2026 09:26:33 +0000</pubDate>
+      <description>Skills 介绍 fba 技能覆盖编码风格、Service / CRUD 开发流程、分页、缓存、Celery、i18n、插件开发与分享指导，使用前先安装</description>
+      <dc:creator>wu-clan</dc:creator>
+    </item>
+  </channel>
+</rss>
