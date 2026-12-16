@@ -214,8 +214,6 @@ export const createTheme = (hostname: string): Theme => plumeTheme({
     permalink: false,
     createTime: false,
   },
-  // 使用自定义 Footer 组件，关闭主题默认页脚
-  footer: false,
   // 目录展示到 4 级标题
   outline: [2, 4],
   llmstxt: {
