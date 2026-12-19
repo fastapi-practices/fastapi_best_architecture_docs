@@ -58,8 +58,7 @@ export const enNavbar: ThemeNavItem[] = defineNavbarConfig([
         icon: "material-symbols:hub-outline",
         items: [
             {
-                text: "AI Powered",
-                icon: "fluent-emoji-flat:brain",
+                text: "AI",
                 items: [
                     {
                         text: "Skills",

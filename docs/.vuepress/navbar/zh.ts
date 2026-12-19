@@ -63,8 +63,7 @@ export const zhNavbar: ThemeNavItem[] = defineNavbarConfig([
         icon: "material-symbols:hub-outline",
         items: [
             {
-                text: "AI 赋能",
-                icon: "fluent-emoji-flat:brain",
+                text: "AI",
                 items: [
                     {
                         text: "Skills",
