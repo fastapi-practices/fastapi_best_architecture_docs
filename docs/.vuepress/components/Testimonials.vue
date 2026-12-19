@@ -156,7 +156,7 @@ const rows = computed(() => {
   font-size: 96px;
   line-height: 1;
   font-family: Georgia, serif;
-  color: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
   pointer-events: none;
   user-select: none;
 }

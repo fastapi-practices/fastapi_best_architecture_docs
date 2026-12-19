@@ -1,20 +1,10 @@
 <template>
-  <span class="hero-title-particles" hidden aria-hidden="true" />
+  <span class="hero-title-wave" hidden aria-hidden="true" />
 </template>
 
 <script setup lang="ts">
 import { nextTick, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useRoute } from 'vuepress/client'
-
-interface Particle {
-  hx: number
-  hy: number
-  x: number
-  y: number
-  vx: number
-  vy: number
-  ch: string
-}
 
 interface TextLine {
   text: string
@@ -28,18 +18,14 @@ interface Palette {
   heroTo: string
 }
 
-const PARTICLE_CHAR = '+'
-const TITLE_SELECTOR = '.vp-home-hero .hero-name, .vp-home-hero .hero-tagline'
-const MOTION = {
-  effectRadius: 54,
-  influenceRadius: 84,
-  repel: 1.35,
-  pointerInfluence: 0.035,
-  spring: 0.045,
-  damping: 0.78,
+const TITLE_SELECTOR = '.vp-home-hero .hero-name'
+const WAVE = {
+  amplitude: 5,
+  frequency: 0.022,
+  speed: 0.0025,
 }
 const route = useRoute()
-const instances = new Set<TitleParticles>()
+const instances = new Set<TitleWave>()
 
 let mountFrame = 0
 let disposed = false
@@ -137,24 +123,14 @@ function buildFont(style: CSSStyleDeclaration) {
   return [style.fontStyle, style.fontWeight, style.fontSize, style.fontFamily].join(' ')
 }
 
-class TitleParticles {
+class TitleWave {
   private readonly element: HTMLElement
   private readonly canvas: HTMLCanvasElement
   private readonly ctx: CanvasRenderingContext2D
   private readonly originalStyle: string | null
   private readonly resizeObserver: ResizeObserver
   private readonly reducedMotion: boolean
-  private readonly isTitle: boolean
-  private readonly mouse = {
-    x: -10000,
-    y: -10000,
-    vx: 0,
-    vy: 0,
-    previousX: null as number | null,
-    previousY: null as number | null,
-  }
 
-  private particles: Particle[] = []
   private lines: TextLine[] = []
   private palette = readPalette()
   private titleGradient: CanvasGradient | null = null
@@ -163,13 +139,11 @@ class TitleParticles {
   private height = 0
   private padding = 0
   private dpr = 1
-  private fontSize = 10
   private textFont = ''
   private destroyed = false
 
   constructor(element: HTMLElement) {
     this.element = element
-    this.isTitle = element.classList.contains('hero-name')
     this.originalStyle = element.getAttribute('style')
     this.reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     this.canvas = document.createElement('canvas')
@@ -235,66 +209,16 @@ class TitleParticles {
     this.canvas.style.width = `${width}px`
     this.canvas.style.height = `${height}px`
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-    this.titleGradient = this.isTitle ? this.createTitleGradient() : null
+    this.titleGradient = this.createTitleGradient()
 
-    const lines = collectTextLines(this.element, rect)
-    this.lines = lines
+    this.lines = collectTextLines(this.element, rect)
     this.textFont = buildFont(style)
-    const source = document.createElement('canvas')
-    source.width = width
-    source.height = height
-
-    const sourceCtx = source.getContext('2d', { willReadFrequently: true })
-    if (!sourceCtx || !lines.length) return
-
-    sourceCtx.font = this.textFont
-    sourceCtx.textAlign = 'left'
-    sourceCtx.textBaseline = 'middle'
-    sourceCtx.fillStyle = '#fff'
-
-    for (const line of lines) {
-      sourceCtx.fillText(line.text, line.x + padding, line.y + padding)
-    }
-
-    const pixels = sourceCtx.getImageData(0, 0, width, height).data
-    const compact = window.matchMedia('(max-width: 959px)').matches
-    const particleSize = this.isTitle
-      ? compact
-        ? 8
-        : Math.max(8.4, Math.min(9.6, Math.max(computedFontSize * 0.09, layoutWidth / 150)))
-      : compact
-        ? 7.2
-        : Math.max(7.2, Math.min(8.4, Math.max(computedFontSize * 0.1, layoutWidth / 170)))
-    const cellWidth = particleSize * 0.72
-    const cellHeight = particleSize * 1.02
-    const particles: Particle[] = []
-
-    for (let y = cellHeight / 2; y < height; y += cellHeight) {
-      for (let x = cellWidth / 2; x < width; x += cellWidth) {
-        const left = Math.max(0, Math.floor(x - cellWidth / 2))
-        const right = Math.min(width - 1, Math.ceil(x + cellWidth / 2))
-        const top = Math.max(0, Math.floor(y - cellHeight / 2))
-        const bottom = Math.min(height - 1, Math.ceil(y + cellHeight / 2))
-        let alphaMax = 0
-
-        for (let py = top; py <= bottom; py++) {
-          for (let px = left; px <= right; px++) {
-            alphaMax = Math.max(alphaMax, pixels[(py * width + px) * 4 + 3] / 255)
-          }
-        }
-
-        if (alphaMax < 0.16) continue
-        particles.push({ hx: x, hy: y, x, y, vx: 0, vy: 0, ch: PARTICLE_CHAR })
-      }
-    }
-
-    this.fontSize = particleSize
-    this.particles = particles
     this.drawStatic()
+    this.start()
   }
 
   private start() {
-    if (this.raf || this.destroyed || this.reducedMotion || !this.particles.length) return
+    if (this.raf || this.destroyed || this.reducedMotion || !this.lines.length) return
     this.raf = requestAnimationFrame(this.tick)
   }
 
@@ -319,8 +243,10 @@ class TitleParticles {
     return gradient
   }
 
-  private drawCrispText() {
+  private drawText() {
     const ctx = this.ctx
+    const phase = performance.now() * WAVE.speed
+    ctx.clearRect(0, 0, this.width, this.height)
     ctx.save()
     ctx.font = this.textFont
     ctx.textAlign = 'left'
@@ -328,163 +254,25 @@ class TitleParticles {
     ctx.fillStyle = this.titleGradient || this.palette.calm
 
     for (const line of this.lines) {
-      ctx.fillText(line.text, line.x + this.padding, line.y + this.padding)
+      let cursorX = line.x + this.padding
+      for (const char of Array.from(line.text)) {
+        const offsetY = Math.sin(cursorX * WAVE.frequency - phase) * WAVE.amplitude
+        ctx.fillText(char, cursorX, line.y + this.padding + offsetY)
+        cursorX += ctx.measureText(char).width
+      }
     }
     ctx.restore()
-  }
-
-  private fillParticles(particles: Particle[], color: string | CanvasGradient) {
-    const ctx = this.ctx
-    ctx.fillStyle = color
-    ctx.font = `700 ${this.fontSize}px "JetBrains Mono", ui-monospace, monospace`
-    ctx.textAlign = 'center'
-    ctx.textBaseline = 'middle'
-
-    for (const particle of particles) {
-      const x = Math.round(particle.x * this.dpr) / this.dpr
-      const y = Math.round(particle.y * this.dpr) / this.dpr
-      ctx.fillText(particle.ch, x, y)
-    }
-  }
-
-  private get isPointerNear() {
-    const margin = MOTION.influenceRadius
-    const { x, y } = this.mouse
-    return x >= -margin && x <= this.width + margin && y >= -margin && y <= this.height + margin
-  }
-
-  private drawPointerParticles() {
-    if (!this.isPointerNear) return
-
-    const ctx = this.ctx
-    const mouse = this.mouse
-    const radius = MOTION.effectRadius + 28
-    const radiusSquared = radius * radius
-    const particles = this.particles.filter((particle) => {
-      const dx = particle.hx - mouse.x
-      const dy = particle.hy - mouse.y
-      return dx * dx + dy * dy <= radiusSquared
-    })
-    if (!particles.length) return
-
-    ctx.save()
-    ctx.beginPath()
-    ctx.arc(mouse.x, mouse.y, radius, 0, Math.PI * 2)
-    ctx.clip()
-    this.fillParticles(particles, this.titleGradient || this.palette.calm)
-    ctx.restore()
-  }
-
-  private drawScene() {
-    const ctx = this.ctx
-    const mouse = this.mouse
-    ctx.clearRect(0, 0, this.width, this.height)
-    this.drawCrispText()
-
-    if (!this.isPointerNear) return
-
-    const maskRadius = MOTION.effectRadius + 12
-    const mask = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, maskRadius)
-    mask.addColorStop(0, 'rgba(0, 0, 0, 1)')
-    mask.addColorStop(0.72, 'rgba(0, 0, 0, 1)')
-    mask.addColorStop(1, 'rgba(0, 0, 0, 0)')
-
-    ctx.save()
-    ctx.globalCompositeOperation = 'destination-out'
-    ctx.fillStyle = mask
-    ctx.beginPath()
-    ctx.arc(mouse.x, mouse.y, maskRadius, 0, Math.PI * 2)
-    ctx.fill()
-    ctx.restore()
-
-    this.drawPointerParticles()
   }
 
   private tick = () => {
     this.raf = 0
     if (this.destroyed || this.reducedMotion) return
-
-    const mouse = this.mouse
-    const radius = MOTION.influenceRadius
-    const radiusSquared = radius * radius
-    let isMoving = false
-
-    if (this.isPointerNear) {
-      for (const particle of this.particles) {
-        const dx = particle.x - mouse.x
-        const dy = particle.y - mouse.y
-        const distanceSquared = dx * dx + dy * dy
-
-        if (distanceSquared < radiusSquared) {
-          const distance = Math.sqrt(distanceSquared) || 1
-          const force = 1 - distance / radius
-          const forceSquared = force * force
-          particle.vx += dx / distance * forceSquared * MOTION.repel + mouse.vx * forceSquared * MOTION.pointerInfluence
-          particle.vy += dy / distance * forceSquared * MOTION.repel + mouse.vy * forceSquared * MOTION.pointerInfluence
-        }
-
-        particle.vx += (particle.hx - particle.x) * MOTION.spring
-        particle.vy += (particle.hy - particle.y) * MOTION.spring
-        particle.vx *= MOTION.damping
-        particle.vy *= MOTION.damping
-        particle.x += particle.vx
-        particle.y += particle.vy
-
-        if (
-          Math.abs(particle.vx) > 0.015
-          || Math.abs(particle.vy) > 0.015
-          || Math.abs(particle.x - particle.hx) > 0.05
-          || Math.abs(particle.y - particle.hy) > 0.05
-        ) {
-          isMoving = true
-        }
-      }
-    }
-
-    mouse.vx *= 0.78
-    mouse.vy *= 0.78
-    this.drawScene()
-
-    if (isMoving) this.raf = requestAnimationFrame(this.tick)
+    this.drawText()
+    this.raf = requestAnimationFrame(this.tick)
   }
 
   private drawStatic() {
-    this.drawScene()
-  }
-
-  pointerMove(clientX: number, clientY: number) {
-    if (this.destroyed || this.reducedMotion) return
-
-    const rect = this.canvas.getBoundingClientRect()
-    const x = clientX - rect.left
-    const y = clientY - rect.top
-    const margin = MOTION.influenceRadius
-    const mouse = this.mouse
-
-    if (x < -margin || x > this.width + margin || y < -margin || y > this.height + margin) {
-      mouse.x = mouse.y = -10000
-      mouse.vx = mouse.vy = 0
-      mouse.previousX = mouse.previousY = null
-      this.start()
-      return
-    }
-
-    if (mouse.previousX !== null && mouse.previousY !== null) {
-      mouse.vx = Math.max(-18, Math.min(18, x - mouse.previousX))
-      mouse.vy = Math.max(-18, Math.min(18, y - mouse.previousY))
-    }
-
-    mouse.previousX = mouse.x = x
-    mouse.previousY = mouse.y = y
-    this.start()
-  }
-
-  pointerLeave() {
-    const mouse = this.mouse
-    mouse.x = mouse.y = -10000
-    mouse.previousX = mouse.previousY = null
-    mouse.vx = mouse.vy = 0
-    this.start()
+    this.drawText()
   }
 
   refreshPalette() {
@@ -520,9 +308,9 @@ function mountInstances() {
 
   for (const element of document.querySelectorAll<HTMLElement>(TITLE_SELECTOR)) {
     try {
-      instances.add(new TitleParticles(element))
+      instances.add(new TitleWave(element))
     } catch (error) {
-      console.warn('Unable to initialize hero title particles', error)
+      console.warn('Unable to initialize hero title wave', error)
     }
   }
 }
@@ -538,27 +326,9 @@ function scheduleMount() {
   })
 }
 
-function handlePointerMove(event: PointerEvent) {
-  for (const instance of instances) instance.pointerMove(event.clientX, event.clientY)
-}
-
-function handlePointerOut(event: PointerEvent) {
-  if (event.relatedTarget === null) {
-    for (const instance of instances) instance.pointerLeave()
-  }
-}
-
-function handleWindowBlur() {
-  for (const instance of instances) instance.pointerLeave()
-}
-
 watch(() => route.path, scheduleMount)
 
 onMounted(() => {
-  window.addEventListener('pointermove', handlePointerMove, { passive: true })
-  window.addEventListener('pointerout', handlePointerOut, { passive: true })
-  window.addEventListener('blur', handleWindowBlur)
-
   let previousTheme = document.documentElement.dataset.theme
   themeObserver = new MutationObserver(() => {
     const theme = document.documentElement.dataset.theme
@@ -576,9 +346,5 @@ onBeforeUnmount(() => {
   clearInstances()
   themeObserver?.disconnect()
   themeObserver = null
-
-  window.removeEventListener('pointermove', handlePointerMove)
-  window.removeEventListener('pointerout', handlePointerOut)
-  window.removeEventListener('blur', handleWindowBlur)
 })
 </script>

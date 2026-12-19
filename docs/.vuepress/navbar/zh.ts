@@ -59,35 +59,35 @@ export const zhNavbar: ThemeNavItem[] = defineNavbarConfig([
         ],
     },
     {
-        text: "AI 赋能",
-        icon: "fluent-emoji-flat:brain",
-        items: [
-            {
-                text: "Skills",
-                icon: "hugeicons:language-skill",
-                link: "/ai/skills",
-            },
-            {
-                text: "MCP",
-                icon: "flat-color-icons:mind-map",
-                link: "/ai/mcp",
-            },
-            {
-                text: "Prompt",
-                icon: "fluent-emoji-flat:memo",
-                link: "/ai/prompt",
-            },
-            {
-                text: "LLMs.txt",
-                icon: "fluent-emoji-flat:robot",
-                link: "/ai/llms",
-            },
-        ],
-    },
-    {
         text: "生态系统",
         icon: "material-symbols:hub-outline",
         items: [
+            {
+                text: "AI 赋能",
+                icon: "fluent-emoji-flat:brain",
+                items: [
+                    {
+                        text: "Skills",
+                        icon: "hugeicons:language-skill",
+                        link: "/ai/skills",
+                    },
+                    {
+                        text: "MCP",
+                        icon: "flat-color-icons:mind-map",
+                        link: "/ai/mcp",
+                    },
+                    {
+                        text: "Prompt",
+                        icon: "fluent-emoji-flat:memo",
+                        link: "/ai/prompt",
+                    },
+                    {
+                        text: "LLMs.txt",
+                        icon: "fluent-emoji-flat:robot",
+                        link: "/ai/llms",
+                    },
+                ],
+            },
             {
                 text: "资源",
                 items: [

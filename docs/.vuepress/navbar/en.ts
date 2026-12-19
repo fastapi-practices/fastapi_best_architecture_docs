@@ -54,35 +54,35 @@ export const enNavbar: ThemeNavItem[] = defineNavbarConfig([
         ],
     },
     {
-        text: "AI Powered",
-        icon: "fluent-emoji-flat:brain",
-        items: [
-            {
-                text: "Skills",
-                icon: "hugeicons:language-skill",
-                link: "/en/ai/skills",
-            },
-            {
-                text: "MCP",
-                icon: "flat-color-icons:mind-map",
-                link: "/en/ai/mcp",
-            },
-            {
-                text: "Prompt",
-                icon: "fluent-emoji-flat:memo",
-                link: "/en/ai/prompt",
-            },
-            {
-                text: "LLMs.txt",
-                icon: "fluent-emoji-flat:robot",
-                link: "/en/ai/llms",
-            },
-        ],
-    },
-    {
         text: "Ecosystem",
         icon: "material-symbols:hub-outline",
         items: [
+            {
+                text: "AI Powered",
+                icon: "fluent-emoji-flat:brain",
+                items: [
+                    {
+                        text: "Skills",
+                        icon: "hugeicons:language-skill",
+                        link: "/en/ai/skills",
+                    },
+                    {
+                        text: "MCP",
+                        icon: "flat-color-icons:mind-map",
+                        link: "/en/ai/mcp",
+                    },
+                    {
+                        text: "Prompt",
+                        icon: "fluent-emoji-flat:memo",
+                        link: "/en/ai/prompt",
+                    },
+                    {
+                        text: "LLMs.txt",
+                        icon: "fluent-emoji-flat:robot",
+                        link: "/en/ai/llms",
+                    },
+                ],
+            },
             {
                 text: "Resources",
                 items: [

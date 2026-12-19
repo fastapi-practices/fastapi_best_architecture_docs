@@ -11,9 +11,6 @@ head:
 config:
   - type: hero
     full: true
-    effect: tint-plate
-    effectConfig:
-      rgb: 240
     hero:
       name: FastAPI Best Architecture
       tagline: 企业级后端架构解决方案
@@ -34,6 +31,7 @@ config:
         - theme: alt
           text: DeepWiki 文档
           link: https://deepwiki.com/fastapi-practices/fastapi-best-architecture
+  - type: ProjectStats
   - type: features
     title: 企业级开发，开箱即用
     description: 三层架构打底，插件生态扩展，AI 贯穿协作
@@ -62,9 +60,6 @@ config:
         icon: ph:cloud-arrow-up-duotone
         details: Docker Compose 编排就位，PostgreSQL 生产可用
         link: /backend/deploy/Docker
-  - type: LatestPosts
-    count: 6
-  - type: ProjectStats
   - type: Testimonials
   - type: custom
   - type: SponsorSwiper

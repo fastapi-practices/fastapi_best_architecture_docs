@@ -1,20 +1,20 @@
 <template>
   <section class="project-stats">
-    <header class="stats-header">
-      <h2 class="stats-title">{{ t('projectStats.title') }}</h2>
-      <p class="stats-subtitle">{{ t('projectStats.subtitle') }}</p>
-    </header>
-
-    <div class="stats-grid">
-      <a v-for="item in items" :key="item.key" :href="item.href" target="_blank" rel="noreferrer" class="stats-card"
-        :class="{ 'is-loading': item.loading }">
-        <div class="stats-icon" v-html="item.icon"></div>
-        <div class="stats-value">
+    <div class="stats-row">
+      <a
+        v-for="item in items"
+        :key="item.key"
+        :href="item.href"
+        target="_blank"
+        rel="noreferrer"
+        class="stats-item"
+        :class="{ 'is-loading': item.loading }"
+      >
+        <span class="stats-value">
           <span v-if="item.loading" class="stats-skeleton"></span>
-          <span v-else>{{ item.display }}</span>
-          <span class="stats-suffix" v-if="!item.loading && item.suffix">{{ item.suffix }}</span>
-        </div>
-        <div class="stats-label">{{ item.label }}</div>
+          <template v-else>{{ item.display }}</template>
+        </span>
+        <span class="stats-label">{{ item.label }}</span>
       </a>
     </div>
   </section>
@@ -139,47 +139,37 @@ const loading = reactive({
 
 const format = (n: number | null): string => {
   if (n === null) return '—'
-  if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1).replace(/\.0$/, '')}M`
-  if (n >= 1000) return `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k`
-  return String(n)
+  return n.toLocaleString('en-US')
 }
 
 const items = computed(() => [
   {
     key: 'stars',
-    label: 'GitHub Stars',
+    label: t('projectStats.stars'),
     display: format(stats.stars),
-    suffix: '',
     loading: loading.github,
     href: `https://github.com/${REPO}/stargazers`,
-    icon: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27z"/></svg>`,
   },
   {
     key: 'forks',
-    label: 'Forks',
+    label: t('projectStats.forks'),
     display: format(stats.forks),
-    suffix: '',
     loading: loading.github,
     href: `https://github.com/${REPO}/network/members`,
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v3c0 1.7-1.3 3-3 3H9c-1.7 0-3-1.3-3-3V9"/><path d="M12 15v0"/></svg>`,
   },
   {
     key: 'contributors',
     label: t('projectStats.contributors'),
     display: format(stats.contributors),
-    suffix: '+',
     loading: loading.contributors,
     href: `https://github.com/${REPO}/graphs/contributors`,
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
   },
   {
     key: 'plugins',
     label: t('projectStats.plugins'),
     display: format(stats.plugins),
-    suffix: '',
     loading: loading.plugins,
     href: withBase(withLocale('/marketplace.html')),
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7h-3V4a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v3H4a1 1 0 0 0-1 1v8a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4V8a1 1 0 0 0-1-1z"/><path d="M9 14v3"/><path d="M15 14v3"/></svg>`,
   },
 ])
 
@@ -298,117 +288,53 @@ onMounted(async () => {
 .project-stats {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 56px 24px;
+  padding: 40px 24px;
 }
 
-.stats-header {
-  text-align: center;
-  margin-bottom: 36px;
-}
-
-.stats-title {
-  font-size: 24px;
-  font-weight: 700;
-  color: var(--vp-c-text-1);
-  margin-bottom: 16px;
-  letter-spacing: -0.02em;
-}
-
-.stats-subtitle {
-  font-size: 15px;
-  color: var(--vp-c-text-2);
-  margin: 0;
-}
-
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-}
-
-@media (max-width: 768px) {
-  .stats-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.stats-card {
-  position: relative;
+.stats-row {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 22px 20px;
-  background: var(--vp-c-bg-soft);
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 12px;
-  text-decoration: none;
-  transition: transform 0.2s ease, border-color 0.2s ease;
-  overflow: hidden;
-}
-
-.stats-card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(0, 148, 133, 0.08), transparent 55%);
-  opacity: 0;
-  transition: opacity 0.25s ease;
-  pointer-events: none;
-}
-
-.stats-card:hover {
-  border-color: var(--vp-c-brand-1);
-  transform: translateY(-3px);
-}
-
-.stats-card:hover::before {
-  opacity: 1;
-}
-
-.stats-icon {
-  width: 36px;
-  height: 36px;
-  display: inline-flex;
-  align-items: center;
+  flex-wrap: wrap;
+  align-items: baseline;
   justify-content: center;
-  color: var(--vp-c-brand-1);
-  background: var(--vp-c-brand-soft);
-  border-radius: 10px;
+  gap: 20px 48px;
 }
 
-.stats-icon :deep(svg) {
-  width: 20px;
-  height: 20px;
+.stats-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.stats-item:hover {
+  opacity: 0.78;
 }
 
 .stats-value {
-  font-size: 32px;
-  font-weight: 700;
-  color: var(--vp-c-text-1);
-  line-height: 1;
   display: inline-flex;
   align-items: baseline;
-  gap: 2px;
-  letter-spacing: -0.02em;
-}
-
-.stats-suffix {
-  font-size: 18px;
-  font-weight: 600;
+  font-size: clamp(26px, 2.8vw, 36px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
   color: var(--vp-c-brand-1);
+  font-variant-numeric: tabular-nums;
 }
 
 .stats-label {
-  font-size: 13px;
-  color: var(--vp-c-text-2);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
   letter-spacing: 0.02em;
+  color: var(--vp-c-text-2);
+  white-space: nowrap;
 }
 
 .stats-skeleton {
   display: inline-block;
   width: 64px;
-  height: 28px;
+  height: 32px;
   border-radius: 6px;
   background: linear-gradient(90deg, var(--vp-c-bg-soft), var(--vp-c-divider), var(--vp-c-bg-soft));
   background-size: 200% 100%;
@@ -422,6 +348,20 @@ onMounted(async () => {
 
   100% {
     background-position: -200% 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 20px;
+  }
+
+  .stats-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
   }
 }
 </style>

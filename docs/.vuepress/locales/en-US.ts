@@ -24,6 +24,8 @@ export default {
   projectStats: {
     title: 'Open source, community driven',
     subtitle: "The numbers speak for developers' real choices",
+    stars: 'GitHub Stars',
+    forks: 'Forks',
     contributors: 'Contributors',
     plugins: 'Official plugins',
   },

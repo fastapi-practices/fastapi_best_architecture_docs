@@ -24,8 +24,10 @@ export default {
   projectStats: {
     title: '开源驱动，社区共建',
     subtitle: '数字会说话，这是开发者们的真实选择',
-    contributors: '贡献者',
-    plugins: '官方插件',
+    stars: '全平台 Star',
+    forks: '次 Fork',
+    contributors: '位贡献者',
+    plugins: '个官方插件',
   },
   testimonials: {
     title: '社区在说',

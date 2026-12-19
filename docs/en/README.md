@@ -7,9 +7,6 @@ signDown: true
 config:
   - type: hero
     full: true
-    effect: tint-plate
-    effectConfig:
-      rgb: 240
     hero:
       name: FastAPI Best Architecture
       tagline: Enterprise Backend Architecture
@@ -32,6 +29,7 @@ config:
         - theme: alt
           text: DeepWiki Docs
           link: https://deepwiki.com/fastapi-practices/fastapi-best-architecture
+  - type: ProjectStats
   - type: features
     title: Enterprise-ready, out of the box
     description: Three-layer core, plugin ecosystem, AI-first collaboration
@@ -60,9 +58,6 @@ config:
         icon: ph:cloud-arrow-up-duotone
         details: Docker Compose ready with a production-ready PostgreSQL setup
         link: /en/backend/deploy/Docker
-  - type: LatestPosts
-    count: 6
-  - type: ProjectStats
   - type: Testimonials
   - type: custom
   - type: SponsorSwiper
