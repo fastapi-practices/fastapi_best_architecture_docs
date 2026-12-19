@@ -112,16 +112,6 @@ export const enNavbar: ThemeNavItem[] = defineNavbarConfig([
                         link: "https://wu-clan.github.io/homepage",
                     },
                     {
-                        text: "GitHub Issues",
-                        icon: "mdi:bug-outline",
-                        link: "https://github.com/fastapi-practices/fastapi-best-architecture/issues",
-                    },
-                    {
-                        text: "GitHub Discussions",
-                        icon: "mdi:forum-outline",
-                        link: "https://github.com/fastapi-practices/fastapi-best-architecture/discussions",
-                    },
-                    {
                         text: "Ideas & Suggestions",
                         icon: "material-symbols:lightbulb-outline",
                         link: "https://discord.gg/xp8M6nY4NA",

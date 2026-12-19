@@ -117,16 +117,6 @@ export const zhNavbar: ThemeNavItem[] = defineNavbarConfig([
                         link: "https://wu-clan.github.io/homepage",
                     },
                     {
-                        text: "Github 问题",
-                        icon: "mdi:bug-outline",
-                        link: "https://github.com/fastapi-practices/fastapi-best-architecture/issues",
-                    },
-                    {
-                        text: "Github 讨论",
-                        icon: "mdi:forum-outline",
-                        link: "https://github.com/fastapi-practices/fastapi-best-architecture/discussions",
-                    },
-                    {
                         text: "想法和建议",
                         icon: "material-symbols:lightbulb-outline",
                         link: "https://discord.gg/xp8M6nY4NA",
