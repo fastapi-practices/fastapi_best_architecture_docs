@@ -26,7 +26,3 @@ Starting from fba 2.0.0, MySQL support has been removed and the custom `TimeZone
 :::
 
 fba uses the second solution: every datetime column uses PostgreSQL's native `TIMESTAMP WITH TIME ZONE` type (that is, SQLAlchemy's `sa.DateTime(timezone=True)`). Values are converted to the current timezone by `backend/utils/timezone.py` before being written, and the database returns timezone-aware timestamps on read.
-
-::: tip
-`TIMESTAMP WITH TIME ZONE` stores the instant itself and is not affected by the session timezone, so queries and displays stay consistent across timezones
-:::

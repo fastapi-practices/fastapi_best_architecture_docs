@@ -36,3 +36,5 @@ description: 前端传统部署：使用 Nginx 托管打包后的前端静态资
 3. 上传
 
    将 `/apps/web-antdv-next/dist` 目录下的所有文件上传到服务器的 `/var/www/fba_ui/` 目录下
+
+:::

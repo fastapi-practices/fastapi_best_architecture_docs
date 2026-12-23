@@ -36,35 +36,38 @@
     position: relative;
 }
 
-/* 首页 Hero 精确间距变量：logo 距导航栏 64px，标题距 logo 24px */
-.vp-home-hero {
-    --fba-hero-logo-size: 68px;
-    --fba-hero-logo-top: calc(var(--vp-nav-height) + 64px);
-    --fba-hero-text-gap: 24px;
-    --fba-hero-stack-top: calc(var(--fba-hero-logo-top) + var(--fba-hero-logo-size) + var(--fba-hero-text-gap));
+.vp-home-hero .hero-content {
+    max-width: calc(100vw - 32px) !important;
 }
 
-/* FBA Logo - 居中显示在霓虹灯文字上方 */
-.vp-home-hero::before {
+/* 首页 Hero 间距变量：标题距 logo 24px */
+.vp-home-hero {
+    --fba-hero-logo-size: 68px;
+    --fba-hero-text-gap: 24px;
+}
+
+/* FBA Logo - 作为 Hero 内容的一部分，随整块文字一起居中 */
+.vp-home-hero .hero-content::before {
     content: "";
-    position: absolute;
-    top: var(--fba-hero-logo-top);
-    left: 50%;
-    z-index: 2;
+    display: block;
     width: var(--fba-hero-logo-size);
     height: var(--fba-hero-logo-size);
-    transform: translateX(-50%);
+    margin: 0 auto var(--fba-hero-text-gap);
     background: url("https://wu-clan.github.io/picx-images-hosting/logo/fba.png") center / contain no-repeat;
     filter: drop-shadow(0 4px 14px rgba(0, 148, 133, 0.22));
     pointer-events: none;
 }
 
 .vp-home-hero.full .hero-container {
-    align-items: flex-start !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
 
 .vp-home-hero.full .hero-container .hero-content {
-    margin-top: var(--fba-hero-stack-top) !important;
+    margin-top: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center;
 }
 
 /* 首页按钮下方协议说明：不重要的配色，MIT 可点击 */
@@ -150,7 +153,6 @@
 /* 矮屏移动端：压缩间距，保证 logo 与协议说明完整可见 */
 @media (max-width: 959px) and (max-height: 720px) {
     .vp-home-hero {
-        --fba-hero-logo-top: calc(var(--vp-nav-height) + 16px);
         --fba-hero-text-gap: 12px;
     }
 

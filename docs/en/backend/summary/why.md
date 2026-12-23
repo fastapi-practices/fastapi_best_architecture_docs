@@ -74,3 +74,22 @@ While creating and iterating fba, we also extracted some independent packages. T
 
 Although fba keeps coupling as low as possible, the full edition still ships many modules. If you only need a minimal
 architecture, use the slim edition. See [Slim Edition](./slim.md) for details.
+
+## Quality and Standards
+
+- Use reStructuredText docstring style throughout
+
+  We write Python docstrings in reStructuredText style. It is widely used in the Python ecosystem and integrates well with mainstream IDEs.
+
+- Keep up with framework updates quickly
+
+  We actively follow new features in core dependencies such as FastAPI, Pydantic, and SQLAlchemy, and integrate them incrementally where compatibility allows.
+
+- Strict code quality
+
+  We enforce strict CI code quality checks and [rules](https://github.com/fastapi-practices/fastapi-best-architecture/blob/master/pyproject.toml), using
+  Ruff as the main linter to enforce code quality on every PR.
+
+- Ongoing recognition
+
+  We do not use promotional guidance here. You are welcome to ask questions in any community or chat group, and we welcome real user feedback.

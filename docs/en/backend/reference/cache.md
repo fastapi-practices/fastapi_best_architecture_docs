@@ -173,8 +173,4 @@ Writes use `TOKEN_EXPIRE_SECONDS` as the TTL. The manager also provides bulk evi
 
 ## Related Configuration
 
-- [`HTTP_CACHE_TTL`](./conf.md#http_cache_ttl): HTTP cache TTL in seconds
-
-::: tip
-The SDK also ships `cache_put()` (write-through caching). fba does not use it today, but you can import it when you need "write to cache, then return"
-:::
+- [`HTTP_CACHE_TTL`](./conf.md#http-cache-ttl): HTTP cache TTL in seconds

@@ -173,5 +173,5 @@ f'{settings.JWT_USER_REDIS_PREFIX}:{user_id}'
 
 ## 相关配置
 
-- [`HTTP_CACHE_TTL`](./conf.md#http_cache_ttl)：HTTP 缓存过期时长（秒）
+- [`HTTP_CACHE_TTL`](./conf.md#http-cache-ttl)：HTTP 缓存过期时长（秒）
 
