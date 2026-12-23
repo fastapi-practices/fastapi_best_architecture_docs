@@ -17,6 +17,7 @@ import PrivacyPolicy from "./components/PrivacyPolicy.vue";
 import ProjectStats from './components/ProjectStats.vue';
 import SponsorLayoutFloat from './components/SponsorLayoutFloat.vue';
 import SponsorPage from './components/SponsorPage.vue';
+import AutoLocaleRedirect from './components/AutoLocaleRedirect.vue';
 import SponsorSwiper from './components/SponsorSwiper.vue';
 import Testimonials from './components/Testimonials.vue';
 import Users from './components/Users.vue';
@@ -48,6 +49,7 @@ export default defineClientConfig({
         //}),
     },
     rootComponents: [
+        AutoLocaleRedirect,
         HeroLicense,
         HeroTitleParticles,
         // AiNeuralBadge,
