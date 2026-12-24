@@ -137,12 +137,11 @@ export const createTheme = (hostname: string): Theme => plumeTheme({
   ],
   navbarSocialInclude: ["github"],
 
-  // 展示「最后更新于」「贡献者」「变更历史」
-  lastUpdated: {
-    formatOptions: { dateStyle: "medium", timeStyle: "short" },
-  },
-  contributors: true,
-  changelog: true,
+  // 关闭文章底部的编辑按钮、最后更新于、贡献者与变更历史
+  editLink: false,
+  lastUpdated: false,
+  contributors: false,
+  changelog: false,
 
   // 阅读偏好：正文宽度 / 护眼背景 / 品牌色 / 阅读辅助线 / 专注模式 / 继续阅读
   readerPreferences: true,
